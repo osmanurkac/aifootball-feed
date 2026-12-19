@@ -1,0 +1,2462 @@
+{
+  "schemaVersion": 1,
+  "league": "Super League",
+  "leagueAverageGoals": 1.084,
+  "homeAdvantage": 1.29,
+  "rho": -0.11,
+  "firstHalfGoalShare": 0.45,
+  "teams": [
+    {
+      "teamId": "fb-619",
+      "attack": 1.385,
+      "defence": 0.882,
+      "cornersMean": 5.36,
+      "cornersSize": 8.0,
+      "cardsMean": 2.07,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-619_579",
+          "name": "A. Živković",
+          "goalShare": 0.286,
+          "expectedMinutes": 81,
+          "cardRate": 0.143,
+          "pos": "M"
+        },
+        {
+          "id": "fb-619_14379",
+          "name": "C. Ndiaye",
+          "goalShare": 0.214,
+          "expectedMinutes": 83,
+          "cardRate": 0.231,
+          "pos": "F"
+        },
+        {
+          "id": "fb-619_216762",
+          "name": "C. Zafeiris",
+          "goalShare": 0.0,
+          "expectedMinutes": 82,
+          "cardRate": 0.231,
+          "pos": "M"
+        },
+        {
+          "id": "fb-619_18760",
+          "name": "J. Kenny",
+          "goalShare": 0.0,
+          "expectedMinutes": 86,
+          "cardRate": 0.182,
+          "pos": "D"
+        },
+        {
+          "id": "fb-619_143363",
+          "name": "Diego Costa",
+          "goalShare": 0.0,
+          "expectedMinutes": 87,
+          "cardRate": 0.222,
+          "pos": "D"
+        },
+        {
+          "id": "fb-619_162229",
+          "name": "G. Michailidis",
+          "goalShare": 0.036,
+          "expectedMinutes": 74,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-619_47298",
+          "name": "Elustondo",
+          "goalShare": 0.0,
+          "expectedMinutes": 58,
+          "cardRate": 0.182,
+          "pos": "D"
+        },
+        {
+          "id": "fb-619_2360",
+          "name": "D. Giannoulis",
+          "goalShare": 0.0,
+          "expectedMinutes": 80,
+          "cardRate": 0.25,
+          "pos": "D"
+        },
+        {
+          "id": "fb-619_21996",
+          "name": "A. Baba",
+          "goalShare": 0.0,
+          "expectedMinutes": 56,
+          "cardRate": 0.091,
+          "pos": "D"
+        },
+        {
+          "id": "fb-619_36885",
+          "name": "P. Hatzidiakos",
+          "goalShare": 0.0,
+          "expectedMinutes": 70,
+          "cardRate": 0.25,
+          "pos": "D"
+        },
+        {
+          "id": "fb-619_21153",
+          "name": "B. Santamaría",
+          "goalShare": 0.0,
+          "expectedMinutes": 53,
+          "cardRate": 0.0,
+          "pos": "M"
+        },
+        {
+          "id": "fb-619_91215",
+          "name": "A. Tsiftsis",
+          "goalShare": 0.0,
+          "expectedMinutes": 76,
+          "cardRate": 0.143,
+          "pos": "G"
+        },
+        {
+          "id": "fb-619_443803",
+          "name": "O. Ugresić",
+          "goalShare": 0.036,
+          "expectedMinutes": 48,
+          "cardRate": 0.2,
+          "pos": "M"
+        },
+        {
+          "id": "fb-619_25310",
+          "name": "J. Pavlenka",
+          "goalShare": 0.0,
+          "expectedMinutes": 87,
+          "cardRate": 0.0,
+          "pos": "G"
+        },
+        {
+          "id": "fb-619_20674",
+          "name": "S. Banza",
+          "goalShare": 0.107,
+          "expectedMinutes": 54,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-619_2374",
+          "name": "D. Pelkas",
+          "goalShare": 0.107,
+          "expectedMinutes": 65,
+          "cardRate": 0.0,
+          "pos": "M"
+        },
+        {
+          "id": "fb-619_14395",
+          "name": "K. Jakić",
+          "goalShare": 0.0,
+          "expectedMinutes": 51,
+          "cardRate": 0.286,
+          "pos": "M"
+        },
+        {
+          "id": "fb-619_684",
+          "name": "Taison",
+          "goalShare": 0.0,
+          "expectedMinutes": 58,
+          "cardRate": 0.0,
+          "pos": "F"
+        }
+      ],
+      "seasonStats": {
+        "form": "DWLWL",
+        "played": 14,
+        "goalsForAvg": 2.0,
+        "goalsAgainstAvg": 1.3,
+        "cleanSheetPct": 0.286,
+        "failedToScorePct": 0.0,
+        "mostUsedFormation": "4-2-3-1"
+      }
+    },
+    {
+      "teamId": "fb-2099",
+      "attack": 0.776,
+      "defence": 1.397,
+      "cornersMean": 5.5,
+      "cornersSize": 13.75,
+      "cardsMean": 2.0,
+      "cardsSize": 6.67,
+      "players": [
+        {
+          "id": "fb-2099_fw",
+          "name": "PAN Forward",
+          "goalShare": 0.25,
+          "expectedMinutes": 82,
+          "cardRate": 0.1
+        },
+        {
+          "id": "fb-2099_am",
+          "name": "PAN Playmaker",
+          "goalShare": 0.17,
+          "expectedMinutes": 85,
+          "cardRate": 0.15
+        },
+        {
+          "id": "fb-2099_wg",
+          "name": "PAN Winger",
+          "goalShare": 0.14,
+          "expectedMinutes": 78,
+          "cardRate": 0.12
+        },
+        {
+          "id": "fb-2099_df",
+          "name": "PAN Defender",
+          "goalShare": 0.06,
+          "expectedMinutes": 90,
+          "cardRate": 0.2
+        }
+      ]
+    },
+    {
+      "teamId": "fb-2110",
+      "attack": 0.792,
+      "defence": 1.235,
+      "cornersMean": 2.43,
+      "cornersSize": 8.0,
+      "cardsMean": 3.93,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-2110_2357",
+          "name": "M. Siampanis",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.083,
+          "pos": "G"
+        },
+        {
+          "id": "fb-2110_6446",
+          "name": "M. Comba",
+          "goalShare": 0.143,
+          "expectedMinutes": 82,
+          "cardRate": 0.308,
+          "pos": "M"
+        },
+        {
+          "id": "fb-2110_26916",
+          "name": "G. Kargas",
+          "goalShare": 0.143,
+          "expectedMinutes": 90,
+          "cardRate": 0.4,
+          "pos": "D"
+        },
+        {
+          "id": "fb-2110_37025",
+          "name": "L. Lamprou",
+          "goalShare": 0.0,
+          "expectedMinutes": 69,
+          "cardRate": 0.167,
+          "pos": "M"
+        },
+        {
+          "id": "fb-2110_40369",
+          "name": "G. Migas",
+          "goalShare": 0.0,
+          "expectedMinutes": 75,
+          "cardRate": 0.455,
+          "pos": "M"
+        },
+        {
+          "id": "fb-2110_276605",
+          "name": "D. Agyakwa",
+          "goalShare": 0.143,
+          "expectedMinutes": 79,
+          "cardRate": 0.1,
+          "pos": "D"
+        },
+        {
+          "id": "fb-2110_289455",
+          "name": "M. González",
+          "goalShare": 0.286,
+          "expectedMinutes": 56,
+          "cardRate": 0.231,
+          "pos": "M"
+        },
+        {
+          "id": "fb-2110_2458",
+          "name": "Jan Hurtado",
+          "goalShare": 0.143,
+          "expectedMinutes": 61,
+          "cardRate": 0.182,
+          "pos": "F"
+        },
+        {
+          "id": "fb-2110_161577",
+          "name": "V. Grosdis",
+          "goalShare": 0.0,
+          "expectedMinutes": 55,
+          "cardRate": 0.333,
+          "pos": "M"
+        },
+        {
+          "id": "fb-2110_122128",
+          "name": "Xesc Regis",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-2110_402",
+          "name": "H. Mendyl",
+          "goalShare": 0.0,
+          "expectedMinutes": 65,
+          "cardRate": 0.778,
+          "pos": "D"
+        },
+        {
+          "id": "fb-2110_25129",
+          "name": "D. Burnić",
+          "goalShare": 0.0,
+          "expectedMinutes": 60,
+          "cardRate": 0.222,
+          "pos": "M"
+        },
+        {
+          "id": "fb-2110_41976",
+          "name": "Y. Neyou",
+          "goalShare": 0.0,
+          "expectedMinutes": 77,
+          "cardRate": 0.286,
+          "pos": "M"
+        },
+        {
+          "id": "fb-2110_41186",
+          "name": "Joca",
+          "goalShare": 0.0,
+          "expectedMinutes": 61,
+          "cardRate": 0.125,
+          "pos": "M"
+        },
+        {
+          "id": "fb-2110_302150",
+          "name": "Gustavo Furtado",
+          "goalShare": 0.0,
+          "expectedMinutes": 50,
+          "cardRate": 0.444,
+          "pos": "M"
+        },
+        {
+          "id": "fb-2110_269453",
+          "name": "H. Essaoubi",
+          "goalShare": 0.0,
+          "expectedMinutes": 61,
+          "cardRate": 0.429,
+          "pos": "D"
+        },
+        {
+          "id": "fb-2110_46825",
+          "name": "K. Bare",
+          "goalShare": 0.0,
+          "expectedMinutes": 53,
+          "cardRate": 0.25,
+          "pos": "M"
+        },
+        {
+          "id": "fb-2110_20713",
+          "name": "Q. Lecoeuche",
+          "goalShare": 0.0,
+          "expectedMinutes": 57,
+          "cardRate": 0.0,
+          "pos": "D"
+        }
+      ],
+      "seasonStats": {
+        "form": "LLDLL",
+        "played": 14,
+        "goalsForAvg": 0.5,
+        "goalsAgainstAvg": 1.9,
+        "cleanSheetPct": 0.143,
+        "failedToScorePct": 0.571,
+        "mostUsedFormation": "4-2-3-1"
+      }
+    },
+    {
+      "teamId": "fb-553",
+      "attack": 1.266,
+      "defence": 0.671,
+      "cornersMean": 6.85,
+      "cornersSize": 7.45,
+      "cardsMean": 2.23,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-553_25004",
+          "name": "S. Ortega",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "G"
+        },
+        {
+          "id": "fb-553_134431",
+          "name": "L. Pirola",
+          "goalShare": 0.0,
+          "expectedMinutes": 78,
+          "cardRate": 0.167,
+          "pos": "D"
+        },
+        {
+          "id": "fb-553_141901",
+          "name": "Jota Silva",
+          "goalShare": 0.32,
+          "expectedMinutes": 72,
+          "cardRate": 0.154,
+          "pos": "F"
+        },
+        {
+          "id": "fb-553_2807",
+          "name": "R. Freuler",
+          "goalShare": 0.0,
+          "expectedMinutes": 74,
+          "cardRate": 0.167,
+          "pos": "M"
+        },
+        {
+          "id": "fb-553_971",
+          "name": "P. Retsos",
+          "goalShare": 0.04,
+          "expectedMinutes": 86,
+          "cardRate": 0.5,
+          "pos": "D"
+        },
+        {
+          "id": "fb-553_841",
+          "name": "N. Tiknizyan",
+          "goalShare": 0.0,
+          "expectedMinutes": 77,
+          "cardRate": 0.182,
+          "pos": "D"
+        },
+        {
+          "id": "fb-553_41130",
+          "name": "Chiquinho",
+          "goalShare": 0.04,
+          "expectedMinutes": 69,
+          "cardRate": 0.0,
+          "pos": "M"
+        },
+        {
+          "id": "fb-553_1609",
+          "name": "K. Fortounis",
+          "goalShare": 0.04,
+          "expectedMinutes": 54,
+          "cardRate": 0.182,
+          "pos": "M"
+        },
+        {
+          "id": "fb-553_339105",
+          "name": "Joel Roca",
+          "goalShare": 0.08,
+          "expectedMinutes": 57,
+          "cardRate": 0.1,
+          "pos": "M"
+        },
+        {
+          "id": "fb-553_39362",
+          "name": "M. Pedersen",
+          "goalShare": 0.0,
+          "expectedMinutes": 77,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-553_27157",
+          "name": "M. Saliakas",
+          "goalShare": 0.04,
+          "expectedMinutes": 73,
+          "cardRate": 0.143,
+          "pos": "D"
+        },
+        {
+          "id": "fb-553_324034",
+          "name": "G. Puerta",
+          "goalShare": 0.0,
+          "expectedMinutes": 70,
+          "cardRate": 0.286,
+          "pos": "M"
+        },
+        {
+          "id": "fb-553_394",
+          "name": "M. Mouandilmadji",
+          "goalShare": 0.12,
+          "expectedMinutes": 54,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-553_195929",
+          "name": "S. Hezze",
+          "goalShare": 0.0,
+          "expectedMinutes": 43,
+          "cardRate": 0.2,
+          "pos": "M"
+        },
+        {
+          "id": "fb-553_291713",
+          "name": "A. González",
+          "goalShare": 0.08,
+          "expectedMinutes": 37,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-553_379985",
+          "name": "Gustavo Sá",
+          "goalShare": 0.0,
+          "expectedMinutes": 33,
+          "cardRate": 0.091,
+          "pos": "M"
+        },
+        {
+          "id": "fb-553_118",
+          "name": "Gelson Martins",
+          "goalShare": 0.04,
+          "expectedMinutes": 30,
+          "cardRate": 0.083,
+          "pos": "M"
+        },
+        {
+          "id": "fb-553_413662",
+          "name": "Z. Smajlović",
+          "goalShare": 0.0,
+          "expectedMinutes": 68,
+          "cardRate": 0.0,
+          "pos": "D"
+        }
+      ],
+      "seasonStats": {
+        "form": "WDWWW",
+        "played": 13,
+        "goalsForAvg": 2.0,
+        "goalsAgainstAvg": 0.6,
+        "cleanSheetPct": 0.538,
+        "failedToScorePct": 0.077,
+        "mostUsedFormation": "4-2-3-1"
+      }
+    },
+    {
+      "teamId": "fb-957",
+      "attack": 1.044,
+      "defence": 1.093,
+      "cornersMean": 5.43,
+      "cornersSize": 8.54,
+      "cardsMean": 2.36,
+      "cardsSize": 3.89,
+      "players": [
+        {
+          "id": "fb-957_290700",
+          "name": "N. Eliasi",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.083,
+          "pos": "G"
+        },
+        {
+          "id": "fb-957_15347",
+          "name": "I. Kosti",
+          "goalShare": 0.0,
+          "expectedMinutes": 86,
+          "cardRate": 0.25,
+          "pos": "M"
+        },
+        {
+          "id": "fb-957_26962",
+          "name": "M. Vichos",
+          "goalShare": 0.143,
+          "expectedMinutes": 82,
+          "cardRate": 0.25,
+          "pos": "D"
+        },
+        {
+          "id": "fb-957_264408",
+          "name": "A. Pantea",
+          "goalShare": 0.143,
+          "expectedMinutes": 77,
+          "cardRate": 0.083,
+          "pos": "D"
+        },
+        {
+          "id": "fb-957_26948",
+          "name": "P. Liagas",
+          "goalShare": 0.0,
+          "expectedMinutes": 83,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-957_88819",
+          "name": "G. Kornezos",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-957_323556",
+          "name": "M. Cobnan",
+          "goalShare": 0.286,
+          "expectedMinutes": 70,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-957_6392",
+          "name": "A. Urzi",
+          "goalShare": 0.0,
+          "expectedMinutes": 60,
+          "cardRate": 0.0,
+          "pos": "M"
+        },
+        {
+          "id": "fb-957_271915",
+          "name": "Octavian Popescu",
+          "goalShare": 0.0,
+          "expectedMinutes": 69,
+          "cardRate": 0.4,
+          "pos": "M"
+        },
+        {
+          "id": "fb-957_26957",
+          "name": "G. Nikas",
+          "goalShare": 0.143,
+          "expectedMinutes": 60,
+          "cardRate": 0.182,
+          "pos": "M"
+        },
+        {
+          "id": "fb-957_26698",
+          "name": "G. Manthatis",
+          "goalShare": 0.0,
+          "expectedMinutes": 70,
+          "cardRate": 0.111,
+          "pos": "M"
+        },
+        {
+          "id": "fb-957_84088",
+          "name": "J. Panzo",
+          "goalShare": 0.0,
+          "expectedMinutes": 76,
+          "cardRate": 0.143,
+          "pos": "D"
+        },
+        {
+          "id": "fb-957_42500",
+          "name": "A. Șut",
+          "goalShare": 0.0,
+          "expectedMinutes": 41,
+          "cardRate": 0.167,
+          "pos": "M"
+        },
+        {
+          "id": "fb-957_26757",
+          "name": "D. Emmanouilidis",
+          "goalShare": 0.0,
+          "expectedMinutes": 37,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-957_159415",
+          "name": "I. Tsivelekidis",
+          "goalShare": 0.0,
+          "expectedMinutes": 81,
+          "cardRate": 0.333,
+          "pos": "D"
+        },
+        {
+          "id": "fb-957_1452",
+          "name": "Mohamed Elneny",
+          "goalShare": 0.0,
+          "expectedMinutes": 73,
+          "cardRate": 0.2,
+          "pos": "M"
+        },
+        {
+          "id": "fb-957_53511",
+          "name": "O. Ožegović",
+          "goalShare": 0.0,
+          "expectedMinutes": 40,
+          "cardRate": 0.125,
+          "pos": "F"
+        },
+        {
+          "id": "fb-957_580867",
+          "name": "M. Balde",
+          "goalShare": 0.143,
+          "expectedMinutes": 37,
+          "cardRate": 0.125,
+          "pos": "F"
+        }
+      ],
+      "seasonStats": {
+        "form": "LDLLD",
+        "played": 14,
+        "goalsForAvg": 0.5,
+        "goalsAgainstAvg": 1.4,
+        "cleanSheetPct": 0.286,
+        "failedToScorePct": 0.643,
+        "mostUsedFormation": "4-2-3-1"
+      }
+    },
+    {
+      "teamId": "fb-2095",
+      "attack": 0.856,
+      "defence": 1.168,
+      "cornersMean": 5.5,
+      "cornersSize": 13.75,
+      "cardsMean": 2.0,
+      "cardsSize": 6.67,
+      "players": [
+        {
+          "id": "fb-2095_fw",
+          "name": "KAL Forward",
+          "goalShare": 0.25,
+          "expectedMinutes": 82,
+          "cardRate": 0.1
+        },
+        {
+          "id": "fb-2095_am",
+          "name": "KAL Playmaker",
+          "goalShare": 0.17,
+          "expectedMinutes": 85,
+          "cardRate": 0.15
+        },
+        {
+          "id": "fb-2095_wg",
+          "name": "KAL Winger",
+          "goalShare": 0.14,
+          "expectedMinutes": 78,
+          "cardRate": 0.12
+        },
+        {
+          "id": "fb-2095_df",
+          "name": "KAL Defender",
+          "goalShare": 0.06,
+          "expectedMinutes": 90,
+          "cardRate": 0.2
+        }
+      ]
+    },
+    {
+      "teamId": "fb-617",
+      "attack": 1.236,
+      "defence": 0.781,
+      "cornersMean": 6.86,
+      "cornersSize": 8.0,
+      "cardsMean": 2.36,
+      "cardsSize": 2.22,
+      "players": [
+        {
+          "id": "fb-617_126",
+          "name": "Iñaki Peña",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "G"
+        },
+        {
+          "id": "fb-617_194",
+          "name": "S. de Vrij",
+          "goalShare": 0.065,
+          "expectedMinutes": 90,
+          "cardRate": 0.143,
+          "pos": "D"
+        },
+        {
+          "id": "fb-617_1627",
+          "name": "D. Calabria",
+          "goalShare": 0.097,
+          "expectedMinutes": 90,
+          "cardRate": 0.071,
+          "pos": "D"
+        },
+        {
+          "id": "fb-617_24873",
+          "name": "R. van Drongelen",
+          "goalShare": 0.0,
+          "expectedMinutes": 89,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-617_342918",
+          "name": "A. Tetteh",
+          "goalShare": 0.194,
+          "expectedMinutes": 70,
+          "cardRate": 0.143,
+          "pos": "F"
+        },
+        {
+          "id": "fb-617_93059",
+          "name": "L. García",
+          "goalShare": 0.097,
+          "expectedMinutes": 68,
+          "cardRate": 0.071,
+          "pos": "M"
+        },
+        {
+          "id": "fb-617_122428",
+          "name": "K. Kangwa",
+          "goalShare": 0.032,
+          "expectedMinutes": 71,
+          "cardRate": 0.231,
+          "pos": "M"
+        },
+        {
+          "id": "fb-617_297139",
+          "name": "E. Camara",
+          "goalShare": 0.0,
+          "expectedMinutes": 69,
+          "cardRate": 0.462,
+          "pos": "M"
+        },
+        {
+          "id": "fb-617_490156",
+          "name": "Santino Andino",
+          "goalShare": 0.032,
+          "expectedMinutes": 74,
+          "cardRate": 0.273,
+          "pos": "M"
+        },
+        {
+          "id": "fb-617_26828",
+          "name": "G. Kiriakopoulos",
+          "goalShare": 0.0,
+          "expectedMinutes": 72,
+          "cardRate": 0.091,
+          "pos": "D"
+        },
+        {
+          "id": "fb-617_323785",
+          "name": "V. Taborda",
+          "goalShare": 0.129,
+          "expectedMinutes": 59,
+          "cardRate": 0.077,
+          "pos": "M"
+        },
+        {
+          "id": "fb-617_37186",
+          "name": "C. Dessers",
+          "goalShare": 0.194,
+          "expectedMinutes": 55,
+          "cardRate": 0.077,
+          "pos": "F"
+        },
+        {
+          "id": "fb-617_21100",
+          "name": "I. Louza",
+          "goalShare": 0.032,
+          "expectedMinutes": 43,
+          "cardRate": 0.154,
+          "pos": "M"
+        },
+        {
+          "id": "fb-617_162451",
+          "name": "A. Salah-Eddine",
+          "goalShare": 0.0,
+          "expectedMinutes": 54,
+          "cardRate": 0.286,
+          "pos": "D"
+        },
+        {
+          "id": "fb-617_129678",
+          "name": "A. Ounahi",
+          "goalShare": 0.032,
+          "expectedMinutes": 47,
+          "cardRate": 0.0,
+          "pos": "M"
+        },
+        {
+          "id": "fb-617_277896",
+          "name": "E. Rastoder",
+          "goalShare": 0.065,
+          "expectedMinutes": 15,
+          "cardRate": 0.167,
+          "pos": "F"
+        },
+        {
+          "id": "fb-617_427373",
+          "name": "Adriano Jagušić",
+          "goalShare": 0.032,
+          "expectedMinutes": 27,
+          "cardRate": 0.333,
+          "pos": "M"
+        },
+        {
+          "id": "fb-617_70078",
+          "name": "F. Pellistri",
+          "goalShare": 0.0,
+          "expectedMinutes": 42,
+          "cardRate": 0.0,
+          "pos": "M"
+        }
+      ],
+      "seasonStats": {
+        "form": "WWWWW",
+        "played": 14,
+        "goalsForAvg": 2.3,
+        "goalsAgainstAvg": 0.4,
+        "cleanSheetPct": 0.571,
+        "failedToScorePct": 0.071,
+        "mostUsedFormation": "4-4-2"
+      }
+    },
+    {
+      "teamId": "fb-955",
+      "attack": 0.822,
+      "defence": 1.114,
+      "cornersMean": 4.14,
+      "cornersSize": 10.21,
+      "cardsMean": 2.43,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-955_184320",
+          "name": "Alex Méndez",
+          "goalShare": 0.0,
+          "expectedMinutes": 89,
+          "cardRate": 0.143,
+          "pos": "D"
+        },
+        {
+          "id": "fb-955_26848",
+          "name": "G. Kotsiras",
+          "goalShare": 0.0,
+          "expectedMinutes": 84,
+          "cardRate": 0.143,
+          "pos": "D"
+        },
+        {
+          "id": "fb-955_127340",
+          "name": "Eder González",
+          "goalShare": 0.0,
+          "expectedMinutes": 82,
+          "cardRate": 0.071,
+          "pos": "M"
+        },
+        {
+          "id": "fb-955_26823",
+          "name": "N. Papadopoulos",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.091,
+          "pos": "G"
+        },
+        {
+          "id": "fb-955_26759",
+          "name": "F. Macheda",
+          "goalShare": 0.364,
+          "expectedMinutes": 69,
+          "cardRate": 0.286,
+          "pos": "F"
+        },
+        {
+          "id": "fb-955_35569",
+          "name": "J. Silva",
+          "goalShare": 0.0,
+          "expectedMinutes": 86,
+          "cardRate": 0.3,
+          "pos": "D"
+        },
+        {
+          "id": "fb-955_391725",
+          "name": "K. Chrisopoulos",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.111,
+          "pos": "D"
+        },
+        {
+          "id": "fb-955_26751",
+          "name": "D. Kourbelis",
+          "goalShare": 0.0,
+          "expectedMinutes": 72,
+          "cardRate": 0.182,
+          "pos": "M"
+        },
+        {
+          "id": "fb-955_237210",
+          "name": "F. Orozco",
+          "goalShare": 0.0,
+          "expectedMinutes": 68,
+          "cardRate": 0.273,
+          "pos": "M"
+        },
+        {
+          "id": "fb-955_1951",
+          "name": "F. Brorsson",
+          "goalShare": 0.0,
+          "expectedMinutes": 80,
+          "cardRate": 0.333,
+          "pos": "D"
+        },
+        {
+          "id": "fb-955_5727",
+          "name": "J. Bartolo",
+          "goalShare": 0.182,
+          "expectedMinutes": 73,
+          "cardRate": 0.25,
+          "pos": "F"
+        },
+        {
+          "id": "fb-955_626396",
+          "name": "D. Laskaris",
+          "goalShare": 0.0,
+          "expectedMinutes": 74,
+          "cardRate": 0.286,
+          "pos": "D"
+        },
+        {
+          "id": "fb-955_26747",
+          "name": "I. Bouzoukis",
+          "goalShare": 0.0,
+          "expectedMinutes": 43,
+          "cardRate": 0.167,
+          "pos": "M"
+        },
+        {
+          "id": "fb-955_124081",
+          "name": "K. Ketu",
+          "goalShare": 0.182,
+          "expectedMinutes": 51,
+          "cardRate": 0.1,
+          "pos": "M"
+        },
+        {
+          "id": "fb-955_19906",
+          "name": "B. Mbunga Kimpioka",
+          "goalShare": 0.091,
+          "expectedMinutes": 45,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-955_306368",
+          "name": "Ricardinho",
+          "goalShare": 0.0,
+          "expectedMinutes": 34,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-955_424375",
+          "name": "A. Papakanellos",
+          "goalShare": 0.182,
+          "expectedMinutes": 33,
+          "cardRate": 0.083,
+          "pos": "M"
+        },
+        {
+          "id": "fb-955_344763",
+          "name": "B. Pérez",
+          "goalShare": 0.0,
+          "expectedMinutes": 65,
+          "cardRate": 0.333,
+          "pos": "M"
+        }
+      ],
+      "seasonStats": {
+        "form": "DLDLD",
+        "played": 14,
+        "goalsForAvg": 0.8,
+        "goalsAgainstAvg": 1.7,
+        "cleanSheetPct": 0.143,
+        "failedToScorePct": 0.357,
+        "mostUsedFormation": "3-4-3"
+      }
+    },
+    {
+      "teamId": "fb-12260",
+      "attack": 0.953,
+      "defence": 1.057,
+      "cornersMean": 3.07,
+      "cornersSize": 3.96,
+      "cardsMean": 2.64,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-12260_1587",
+          "name": "L. Choutesiotis",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.071,
+          "pos": "G"
+        },
+        {
+          "id": "fb-12260_2811",
+          "name": "S. Zuber",
+          "goalShare": 0.0,
+          "expectedMinutes": 87,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-12260_21101",
+          "name": "S. Moutoussamy",
+          "goalShare": 0.182,
+          "expectedMinutes": 82,
+          "cardRate": 0.077,
+          "pos": "M"
+        },
+        {
+          "id": "fb-12260_135844",
+          "name": "J. Perea",
+          "goalShare": 0.273,
+          "expectedMinutes": 81,
+          "cardRate": 0.273,
+          "pos": "F"
+        },
+        {
+          "id": "fb-12260_26681",
+          "name": "D. Stavrópoulos",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.333,
+          "pos": "D"
+        },
+        {
+          "id": "fb-12260_402797",
+          "name": "M. Mountes",
+          "goalShare": 0.0,
+          "expectedMinutes": 74,
+          "cardRate": 0.273,
+          "pos": "D"
+        },
+        {
+          "id": "fb-12260_824",
+          "name": "H. Magnússon",
+          "goalShare": 0.0,
+          "expectedMinutes": 77,
+          "cardRate": 0.1,
+          "pos": "D"
+        },
+        {
+          "id": "fb-12260_2377",
+          "name": "T. Tsingaras",
+          "goalShare": 0.0,
+          "expectedMinutes": 63,
+          "cardRate": 0.091,
+          "pos": "M"
+        },
+        {
+          "id": "fb-12260_334592",
+          "name": "G. Papadopoulos",
+          "goalShare": 0.0,
+          "expectedMinutes": 76,
+          "cardRate": 0.333,
+          "pos": "D"
+        },
+        {
+          "id": "fb-12260_109559",
+          "name": "Serginho",
+          "goalShare": 0.273,
+          "expectedMinutes": 58,
+          "cardRate": 0.182,
+          "pos": "F"
+        },
+        {
+          "id": "fb-12260_348211",
+          "name": "T. Karamanis",
+          "goalShare": 0.0,
+          "expectedMinutes": 57,
+          "cardRate": 0.273,
+          "pos": "D"
+        },
+        {
+          "id": "fb-12260_27035",
+          "name": "D. Tsakmakis",
+          "goalShare": 0.0,
+          "expectedMinutes": 71,
+          "cardRate": 0.375,
+          "pos": "D"
+        },
+        {
+          "id": "fb-12260_1932",
+          "name": "J. Uronen",
+          "goalShare": 0.0,
+          "expectedMinutes": 77,
+          "cardRate": 0.143,
+          "pos": "D"
+        },
+        {
+          "id": "fb-12260_2364",
+          "name": "L. Lyratzis",
+          "goalShare": 0.0,
+          "expectedMinutes": 55,
+          "cardRate": 0.222,
+          "pos": "D"
+        },
+        {
+          "id": "fb-12260_135835",
+          "name": "G. Mitoglou",
+          "goalShare": 0.0,
+          "expectedMinutes": 67,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-12260_443719",
+          "name": "S. Pnevmonidis",
+          "goalShare": 0.0,
+          "expectedMinutes": 43,
+          "cardRate": 0.4,
+          "pos": "M"
+        },
+        {
+          "id": "fb-12260_26696",
+          "name": "S. Tsiloulis",
+          "goalShare": 0.091,
+          "expectedMinutes": 40,
+          "cardRate": 0.2,
+          "pos": "M"
+        },
+        {
+          "id": "fb-12260_127843",
+          "name": "K. Ofori",
+          "goalShare": 0.0,
+          "expectedMinutes": 47,
+          "cardRate": 0.25,
+          "pos": "M"
+        }
+      ],
+      "seasonStats": {
+        "form": "DLLLL",
+        "played": 14,
+        "goalsForAvg": 0.9,
+        "goalsAgainstAvg": 1.7,
+        "cleanSheetPct": 0.143,
+        "failedToScorePct": 0.286,
+        "mostUsedFormation": "4-2-3-1"
+      }
+    },
+    {
+      "teamId": "fb-1123",
+      "attack": 0.957,
+      "defence": 0.954,
+      "cornersMean": 5.21,
+      "cornersSize": 21.33,
+      "cardsMean": 1.93,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-1123_41960",
+          "name": "Ricardo Velho",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.071,
+          "pos": "G"
+        },
+        {
+          "id": "fb-1123_9914",
+          "name": "Fabiano",
+          "goalShare": 0.278,
+          "expectedMinutes": 90,
+          "cardRate": 0.154,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1123_144743",
+          "name": "B. Garré",
+          "goalShare": 0.056,
+          "expectedMinutes": 80,
+          "cardRate": 0.154,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1123_19610",
+          "name": "O. Richards",
+          "goalShare": 0.0,
+          "expectedMinutes": 85,
+          "cardRate": 0.083,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1123_14316",
+          "name": "B. Šutalo",
+          "goalShare": 0.0,
+          "expectedMinutes": 89,
+          "cardRate": 0.364,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1123_30789",
+          "name": "C. Kouamé",
+          "goalShare": 0.167,
+          "expectedMinutes": 69,
+          "cardRate": 0.077,
+          "pos": "F"
+        },
+        {
+          "id": "fb-1123_63542",
+          "name": "M. Hongla",
+          "goalShare": 0.0,
+          "expectedMinutes": 73,
+          "cardRate": 0.167,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1123_25299",
+          "name": "F. Jensen",
+          "goalShare": 0.0,
+          "expectedMinutes": 66,
+          "cardRate": 0.077,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1123_3084",
+          "name": "T. Kadewere",
+          "goalShare": 0.222,
+          "expectedMinutes": 69,
+          "cardRate": 0.25,
+          "pos": "F"
+        },
+        {
+          "id": "fb-1123_56374",
+          "name": "J. Pétris",
+          "goalShare": 0.056,
+          "expectedMinutes": 74,
+          "cardRate": 0.273,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1123_47087",
+          "name": "U. Račić",
+          "goalShare": 0.056,
+          "expectedMinutes": 90,
+          "cardRate": 0.111,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1123_609",
+          "name": "G. Gianniotas",
+          "goalShare": 0.056,
+          "expectedMinutes": 57,
+          "cardRate": 0.182,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1123_82",
+          "name": "N. Fadiga",
+          "goalShare": 0.0,
+          "expectedMinutes": 57,
+          "cardRate": 0.1,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1123_1163",
+          "name": "Bruma",
+          "goalShare": 0.056,
+          "expectedMinutes": 45,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-1123_127470",
+          "name": "T. Dele-Bashiru",
+          "goalShare": 0.0,
+          "expectedMinutes": 45,
+          "cardRate": 0.0,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1123_22146",
+          "name": "Manu García",
+          "goalShare": 0.056,
+          "expectedMinutes": 51,
+          "cardRate": 0.167,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1123_47013",
+          "name": "Rafa Mir",
+          "goalShare": 0.0,
+          "expectedMinutes": 24,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-1123_1584",
+          "name": "Loren Morón",
+          "goalShare": 0.0,
+          "expectedMinutes": 34,
+          "cardRate": 0.0,
+          "pos": "F"
+        }
+      ],
+      "seasonStats": {
+        "form": "WWLLW",
+        "played": 14,
+        "goalsForAvg": 1.4,
+        "goalsAgainstAvg": 1.6,
+        "cleanSheetPct": 0.214,
+        "failedToScorePct": 0.429,
+        "mostUsedFormation": "4-2-3-1"
+      }
+    },
+    {
+      "teamId": "fb-575",
+      "attack": 1.354,
+      "defence": 0.724,
+      "cornersMean": 6.0,
+      "cornersSize": 43.2,
+      "cardsMean": 2.08,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-575_20689",
+          "name": "H. Moukoudi",
+          "goalShare": 0.061,
+          "expectedMinutes": 90,
+          "cardRate": 0.077,
+          "pos": "D"
+        },
+        {
+          "id": "fb-575_141841",
+          "name": "Filipe Relvas",
+          "goalShare": 0.03,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-575_26936",
+          "name": "S. Pilios",
+          "goalShare": 0.03,
+          "expectedMinutes": 88,
+          "cardRate": 0.077,
+          "pos": "D"
+        },
+        {
+          "id": "fb-575_1828",
+          "name": "L. Jović",
+          "goalShare": 0.212,
+          "expectedMinutes": 80,
+          "cardRate": 0.154,
+          "pos": "F"
+        },
+        {
+          "id": "fb-575_61257",
+          "name": "L. Rota",
+          "goalShare": 0.0,
+          "expectedMinutes": 86,
+          "cardRate": 0.364,
+          "pos": "D"
+        },
+        {
+          "id": "fb-575_2118",
+          "name": "R. Marin",
+          "goalShare": 0.03,
+          "expectedMinutes": 77,
+          "cardRate": 0.083,
+          "pos": "M"
+        },
+        {
+          "id": "fb-575_1321",
+          "name": "L. Majer",
+          "goalShare": 0.03,
+          "expectedMinutes": 67,
+          "cardRate": 0.417,
+          "pos": "M"
+        },
+        {
+          "id": "fb-575_8543",
+          "name": "A. Koita",
+          "goalShare": 0.121,
+          "expectedMinutes": 68,
+          "cardRate": 0.273,
+          "pos": "M"
+        },
+        {
+          "id": "fb-575_28041",
+          "name": "M. Vitális",
+          "goalShare": 0.061,
+          "expectedMinutes": 66,
+          "cardRate": 0.273,
+          "pos": "M"
+        },
+        {
+          "id": "fb-575_7398",
+          "name": "B. Varga",
+          "goalShare": 0.182,
+          "expectedMinutes": 75,
+          "cardRate": 0.111,
+          "pos": "F"
+        },
+        {
+          "id": "fb-575_1835",
+          "name": "T. Strakosha",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "G"
+        },
+        {
+          "id": "fb-575_31538",
+          "name": "A. Brignoli",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "G"
+        },
+        {
+          "id": "fb-575_237121",
+          "name": "Zini",
+          "goalShare": 0.152,
+          "expectedMinutes": 44,
+          "cardRate": 0.182,
+          "pos": "F"
+        },
+        {
+          "id": "fb-575_1818",
+          "name": "M. Gaćinović",
+          "goalShare": 0.061,
+          "expectedMinutes": 47,
+          "cardRate": 0.1,
+          "pos": "M"
+        },
+        {
+          "id": "fb-575_606",
+          "name": "P. Mantalos",
+          "goalShare": 0.0,
+          "expectedMinutes": 34,
+          "cardRate": 0.167,
+          "pos": "M"
+        },
+        {
+          "id": "fb-575_55404",
+          "name": "K. Kairinen",
+          "goalShare": 0.0,
+          "expectedMinutes": 37,
+          "cardRate": 0.143,
+          "pos": "M"
+        },
+        {
+          "id": "fb-575_105320",
+          "name": "O. Zubkov",
+          "goalShare": 0.03,
+          "expectedMinutes": 35,
+          "cardRate": 0.0,
+          "pos": "M"
+        },
+        {
+          "id": "fb-575_48488",
+          "name": "D. Kutesa",
+          "goalShare": 0.0,
+          "expectedMinutes": 21,
+          "cardRate": 0.0,
+          "pos": "M"
+        }
+      ],
+      "seasonStats": {
+        "form": "WWWWW",
+        "played": 13,
+        "goalsForAvg": 2.6,
+        "goalsAgainstAvg": 0.6,
+        "cleanSheetPct": 0.538,
+        "failedToScorePct": 0.077,
+        "mostUsedFormation": "4-4-2"
+      }
+    },
+    {
+      "teamId": "fb-1124",
+      "attack": 1.017,
+      "defence": 1.141,
+      "cornersMean": 4.29,
+      "cornersSize": 18.17,
+      "cardsMean": 2.14,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-1124_310442",
+          "name": "N. Athanasiou",
+          "goalShare": 0.111,
+          "expectedMinutes": 84,
+          "cardRate": 0.071,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1124_1602",
+          "name": "T. Androutsos",
+          "goalShare": 0.111,
+          "expectedMinutes": 73,
+          "cardRate": 0.154,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1124_170077",
+          "name": "T. Nuss",
+          "goalShare": 0.167,
+          "expectedMinutes": 70,
+          "cardRate": 0.308,
+          "pos": "F"
+        },
+        {
+          "id": "fb-1124_1603",
+          "name": "A. Bouchalakis",
+          "goalShare": 0.056,
+          "expectedMinutes": 75,
+          "cardRate": 0.25,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1124_14361",
+          "name": "K. Krizmanić",
+          "goalShare": 0.0,
+          "expectedMinutes": 81,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1124_7625",
+          "name": "T. Fountas",
+          "goalShare": 0.167,
+          "expectedMinutes": 72,
+          "cardRate": 0.25,
+          "pos": "F"
+        },
+        {
+          "id": "fb-1124_31045",
+          "name": "D. Nikolaou",
+          "goalShare": 0.0,
+          "expectedMinutes": 78,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1124_122040",
+          "name": "N. Christogeorgos",
+          "goalShare": 0.0,
+          "expectedMinutes": 86,
+          "cardRate": 0.2,
+          "pos": "G"
+        },
+        {
+          "id": "fb-1124_26741",
+          "name": "A. Poungouras",
+          "goalShare": 0.0,
+          "expectedMinutes": 76,
+          "cardRate": 0.182,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1124_36848",
+          "name": "Aitor Cantalapiedra",
+          "goalShare": 0.056,
+          "expectedMinutes": 57,
+          "cardRate": 0.077,
+          "pos": "F"
+        },
+        {
+          "id": "fb-1124_30857",
+          "name": "L. Dickmann",
+          "goalShare": 0.0,
+          "expectedMinutes": 65,
+          "cardRate": 0.0,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1124_417556",
+          "name": "K. Kostoulas",
+          "goalShare": 0.0,
+          "expectedMinutes": 67,
+          "cardRate": 0.1,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1124_47292",
+          "name": "K. Kodro",
+          "goalShare": 0.222,
+          "expectedMinutes": 54,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-1124_20294",
+          "name": "C. Sielis",
+          "goalShare": 0.0,
+          "expectedMinutes": 80,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-1124_26952",
+          "name": "Z. Karachalios",
+          "goalShare": 0.0,
+          "expectedMinutes": 35,
+          "cardRate": 0.167,
+          "pos": "M"
+        },
+        {
+          "id": "fb-1124_388962",
+          "name": "K. Lilo",
+          "goalShare": 0.0,
+          "expectedMinutes": 81,
+          "cardRate": 0.0,
+          "pos": "G"
+        },
+        {
+          "id": "fb-1124_349497",
+          "name": "G. Apostolakis",
+          "goalShare": 0.056,
+          "expectedMinutes": 43,
+          "cardRate": 0.111,
+          "pos": "F"
+        },
+        {
+          "id": "fb-1124_26748",
+          "name": "T. Chatzigiovanis",
+          "goalShare": 0.0,
+          "expectedMinutes": 34,
+          "cardRate": 0.091,
+          "pos": "M"
+        }
+      ],
+      "seasonStats": {
+        "form": "DLWWD",
+        "played": 14,
+        "goalsForAvg": 1.4,
+        "goalsAgainstAvg": 1.1,
+        "cleanSheetPct": 0.5,
+        "failedToScorePct": 0.214,
+        "mostUsedFormation": "3-4-2-1"
+      }
+    },
+    {
+      "teamId": "fb-949",
+      "attack": 0.767,
+      "defence": 1.084,
+      "cornersMean": 3.5,
+      "cornersSize": 8.0,
+      "cardsMean": 2.36,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-949_181198",
+          "name": "Diego Esteban",
+          "goalShare": 0.083,
+          "expectedMinutes": 81,
+          "cardRate": 0.143,
+          "pos": "M"
+        },
+        {
+          "id": "fb-949_142193",
+          "name": "Y. Kucherenko",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.167,
+          "pos": "G"
+        },
+        {
+          "id": "fb-949_162350",
+          "name": "N. Stajić",
+          "goalShare": 0.167,
+          "expectedMinutes": 90,
+          "cardRate": 0.25,
+          "pos": "D"
+        },
+        {
+          "id": "fb-949_15373",
+          "name": "Christian Manrique",
+          "goalShare": 0.0,
+          "expectedMinutes": 86,
+          "cardRate": 0.167,
+          "pos": "D"
+        },
+        {
+          "id": "fb-949_66965",
+          "name": "N. Eraković",
+          "goalShare": 0.0,
+          "expectedMinutes": 64,
+          "cardRate": 0.077,
+          "pos": "M"
+        },
+        {
+          "id": "fb-949_15386",
+          "name": "C. Mavrias",
+          "goalShare": 0.083,
+          "expectedMinutes": 74,
+          "cardRate": 0.1,
+          "pos": "D"
+        },
+        {
+          "id": "fb-949_45671",
+          "name": "K. Aleksić",
+          "goalShare": 0.083,
+          "expectedMinutes": 51,
+          "cardRate": 0.071,
+          "pos": "F"
+        },
+        {
+          "id": "fb-949_20919",
+          "name": "A. Bassi",
+          "goalShare": 0.0,
+          "expectedMinutes": 69,
+          "cardRate": 0.1,
+          "pos": "M"
+        },
+        {
+          "id": "fb-949_45968",
+          "name": "L. Kojić",
+          "goalShare": 0.0,
+          "expectedMinutes": 77,
+          "cardRate": 0.25,
+          "pos": "M"
+        },
+        {
+          "id": "fb-949_180424",
+          "name": "A. Apostolopoulos",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-949_2114",
+          "name": "M. Djenepo",
+          "goalShare": 0.0,
+          "expectedMinutes": 58,
+          "cardRate": 0.0,
+          "pos": "M"
+        },
+        {
+          "id": "fb-949_47663",
+          "name": "G. Granath",
+          "goalShare": 0.167,
+          "expectedMinutes": 70,
+          "cardRate": 0.25,
+          "pos": "D"
+        },
+        {
+          "id": "fb-949_194816",
+          "name": "Y. Badji",
+          "goalShare": 0.083,
+          "expectedMinutes": 46,
+          "cardRate": 0.182,
+          "pos": "F"
+        },
+        {
+          "id": "fb-949_284241",
+          "name": "José Mateo Mejía Piedrahita",
+          "goalShare": 0.0,
+          "expectedMinutes": 53,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-949_283673",
+          "name": "K. Opoku",
+          "goalShare": 0.167,
+          "expectedMinutes": 62,
+          "cardRate": 0.429,
+          "pos": "F"
+        },
+        {
+          "id": "fb-949_76",
+          "name": "M. Nakamba",
+          "goalShare": 0.0,
+          "expectedMinutes": 36,
+          "cardRate": 0.091,
+          "pos": "M"
+        },
+        {
+          "id": "fb-949_161705",
+          "name": "G. Satsias",
+          "goalShare": 0.0,
+          "expectedMinutes": 59,
+          "cardRate": 0.167,
+          "pos": "M"
+        },
+        {
+          "id": "fb-949_388964",
+          "name": "A. Prodromitis",
+          "goalShare": 0.0,
+          "expectedMinutes": 42,
+          "cardRate": 0.25,
+          "pos": "D"
+        }
+      ],
+      "seasonStats": {
+        "form": "LWLWL",
+        "played": 14,
+        "goalsForAvg": 0.9,
+        "goalsAgainstAvg": 1.9,
+        "cleanSheetPct": 0.214,
+        "failedToScorePct": 0.5,
+        "mostUsedFormation": "4-2-3-1"
+      }
+    },
+    {
+      "teamId": "fb-956",
+      "attack": 0.744,
+      "defence": 1.297,
+      "cornersMean": 5.5,
+      "cornersSize": 13.75,
+      "cardsMean": 2.0,
+      "cardsSize": 6.67,
+      "players": [
+        {
+          "id": "fb-956_fw",
+          "name": "LAM Forward",
+          "goalShare": 0.25,
+          "expectedMinutes": 82,
+          "cardRate": 0.1
+        },
+        {
+          "id": "fb-956_am",
+          "name": "LAM Playmaker",
+          "goalShare": 0.17,
+          "expectedMinutes": 85,
+          "cardRate": 0.15
+        },
+        {
+          "id": "fb-956_wg",
+          "name": "LAM Winger",
+          "goalShare": 0.14,
+          "expectedMinutes": 78,
+          "cardRate": 0.12
+        },
+        {
+          "id": "fb-956_df",
+          "name": "LAM Defender",
+          "goalShare": 0.06,
+          "expectedMinutes": 90,
+          "cardRate": 0.2
+        }
+      ]
+    },
+    {
+      "teamId": "fb-953",
+      "attack": 0.835,
+      "defence": 1.199,
+      "cornersMean": 5.5,
+      "cornersSize": 13.75,
+      "cardsMean": 2.0,
+      "cardsSize": 6.67,
+      "players": [
+        {
+          "id": "fb-953_fw",
+          "name": "LAR Forward",
+          "goalShare": 0.25,
+          "expectedMinutes": 82,
+          "cardRate": 0.1
+        },
+        {
+          "id": "fb-953_am",
+          "name": "LAR Playmaker",
+          "goalShare": 0.17,
+          "expectedMinutes": 85,
+          "cardRate": 0.15
+        },
+        {
+          "id": "fb-953_wg",
+          "name": "LAR Winger",
+          "goalShare": 0.14,
+          "expectedMinutes": 78,
+          "cardRate": 0.12
+        },
+        {
+          "id": "fb-953_df",
+          "name": "LAR Defender",
+          "goalShare": 0.06,
+          "expectedMinutes": 90,
+          "cardRate": 0.2
+        }
+      ]
+    },
+    {
+      "teamId": "fb-5050",
+      "attack": 0.971,
+      "defence": 1.178,
+      "cornersMean": 5.07,
+      "cornersSize": 4.13,
+      "cardsMean": 3.29,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-5050_215975",
+          "name": "K. Roukounakis",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.308,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5050_201334",
+          "name": "C. Jolibois",
+          "goalShare": 0.0,
+          "expectedMinutes": 88,
+          "cardRate": 0.308,
+          "pos": "D"
+        },
+        {
+          "id": "fb-5050_47061",
+          "name": "Jorge Pombo",
+          "goalShare": 0.261,
+          "expectedMinutes": 80,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-5050_81224",
+          "name": "M. Ramírez",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.167,
+          "pos": "G"
+        },
+        {
+          "id": "fb-5050_162990",
+          "name": "L. Abanda",
+          "goalShare": 0.043,
+          "expectedMinutes": 82,
+          "cardRate": 0.385,
+          "pos": "D"
+        },
+        {
+          "id": "fb-5050_35665",
+          "name": "Á. Sagal",
+          "goalShare": 0.217,
+          "expectedMinutes": 79,
+          "cardRate": 0.308,
+          "pos": "F"
+        },
+        {
+          "id": "fb-5050_142323",
+          "name": "Tiago Manso",
+          "goalShare": 0.043,
+          "expectedMinutes": 82,
+          "cardRate": 0.417,
+          "pos": "D"
+        },
+        {
+          "id": "fb-5050_156515",
+          "name": "I. Jagne",
+          "goalShare": 0.0,
+          "expectedMinutes": 73,
+          "cardRate": 0.25,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5050_37066",
+          "name": "R. van Eijma",
+          "goalShare": 0.0,
+          "expectedMinutes": 82,
+          "cardRate": 0.444,
+          "pos": "D"
+        },
+        {
+          "id": "fb-5050_163220",
+          "name": "J. Antonisse",
+          "goalShare": 0.043,
+          "expectedMinutes": 68,
+          "cardRate": 0.333,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5050_344570",
+          "name": "A. Christópoulos",
+          "goalShare": 0.13,
+          "expectedMinutes": 46,
+          "cardRate": 0.077,
+          "pos": "F"
+        },
+        {
+          "id": "fb-5050_41586",
+          "name": "Bernardo Martins",
+          "goalShare": 0.087,
+          "expectedMinutes": 37,
+          "cardRate": 0.143,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5050_68184",
+          "name": "Hugo Sousa",
+          "goalShare": 0.0,
+          "expectedMinutes": 50,
+          "cardRate": 0.111,
+          "pos": "D"
+        },
+        {
+          "id": "fb-5050_342896",
+          "name": "Dimitris Theodoridis",
+          "goalShare": 0.043,
+          "expectedMinutes": 34,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-5050_181802",
+          "name": "Gerson Sousa",
+          "goalShare": 0.043,
+          "expectedMinutes": 37,
+          "cardRate": 0.273,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5050_122",
+          "name": "Jordi Mboula",
+          "goalShare": 0.087,
+          "expectedMinutes": 34,
+          "cardRate": 0.0,
+          "pos": "F"
+        },
+        {
+          "id": "fb-5050_26744",
+          "name": "K. Apostolakis",
+          "goalShare": 0.0,
+          "expectedMinutes": 56,
+          "cardRate": 0.4,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5050_68467",
+          "name": "A. Petkov",
+          "goalShare": 0.0,
+          "expectedMinutes": 59,
+          "cardRate": 0.25,
+          "pos": "D"
+        }
+      ],
+      "seasonStats": {
+        "form": "WLDWD",
+        "played": 14,
+        "goalsForAvg": 1.6,
+        "goalsAgainstAvg": 1.7,
+        "cleanSheetPct": 0.143,
+        "failedToScorePct": 0.214,
+        "mostUsedFormation": "4-2-3-1"
+      }
+    },
+    {
+      "teamId": "fb-17991",
+      "attack": 0.923,
+      "defence": 1.193,
+      "cornersMean": 2.64,
+      "cornersSize": 8.0,
+      "cardsMean": 2.57,
+      "cardsSize": 8.0,
+      "players": [
+        {
+          "id": "fb-17991_26821",
+          "name": "G. Athanasiadis",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.214,
+          "pos": "G"
+        },
+        {
+          "id": "fb-17991_15285",
+          "name": "P. Vouros",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.214,
+          "pos": "D"
+        },
+        {
+          "id": "fb-17991_179266",
+          "name": "Piña",
+          "goalShare": 0.0,
+          "expectedMinutes": 88,
+          "cardRate": 0.071,
+          "pos": "D"
+        },
+        {
+          "id": "fb-17991_41284",
+          "name": "Nanu",
+          "goalShare": 0.118,
+          "expectedMinutes": 84,
+          "cardRate": 0.0,
+          "pos": "D"
+        },
+        {
+          "id": "fb-17991_182717",
+          "name": "Carles Soria",
+          "goalShare": 0.0,
+          "expectedMinutes": 83,
+          "cardRate": 0.143,
+          "pos": "D"
+        },
+        {
+          "id": "fb-17991_161958",
+          "name": "V. Sourlis",
+          "goalShare": 0.0,
+          "expectedMinutes": 75,
+          "cardRate": 0.333,
+          "pos": "M"
+        },
+        {
+          "id": "fb-17991_46892",
+          "name": "Ivi López",
+          "goalShare": 0.176,
+          "expectedMinutes": 71,
+          "cardRate": 0.25,
+          "pos": "F"
+        },
+        {
+          "id": "fb-17991_1499",
+          "name": "Pedro Marques",
+          "goalShare": 0.176,
+          "expectedMinutes": 67,
+          "cardRate": 0.091,
+          "pos": "F"
+        },
+        {
+          "id": "fb-17991_138915",
+          "name": "R. Nizet",
+          "goalShare": 0.059,
+          "expectedMinutes": 66,
+          "cardRate": 0.091,
+          "pos": "D"
+        },
+        {
+          "id": "fb-17991_24028",
+          "name": "Y. Roche",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.571,
+          "pos": "D"
+        },
+        {
+          "id": "fb-17991_47441",
+          "name": "N. Radoja",
+          "goalShare": 0.0,
+          "expectedMinutes": 69,
+          "cardRate": 0.111,
+          "pos": "M"
+        },
+        {
+          "id": "fb-17991_7120",
+          "name": "M. Krainz",
+          "goalShare": 0.059,
+          "expectedMinutes": 46,
+          "cardRate": 0.077,
+          "pos": "M"
+        },
+        {
+          "id": "fb-17991_122737",
+          "name": "S. Chakla",
+          "goalShare": 0.059,
+          "expectedMinutes": 39,
+          "cardRate": 0.222,
+          "pos": "D"
+        },
+        {
+          "id": "fb-17991_18832",
+          "name": "Xande Silva",
+          "goalShare": 0.0,
+          "expectedMinutes": 52,
+          "cardRate": 0.333,
+          "pos": "F"
+        },
+        {
+          "id": "fb-17991_70483",
+          "name": "J. Hromada",
+          "goalShare": 0.0,
+          "expectedMinutes": 52,
+          "cardRate": 0.0,
+          "pos": "M"
+        },
+        {
+          "id": "fb-17991_43061",
+          "name": "E. Koljić",
+          "goalShare": 0.0,
+          "expectedMinutes": 43,
+          "cardRate": 0.143,
+          "pos": "F"
+        },
+        {
+          "id": "fb-17991_478201",
+          "name": "A. Žulevič",
+          "goalShare": 0.235,
+          "expectedMinutes": 50,
+          "cardRate": 0.167,
+          "pos": "F"
+        },
+        {
+          "id": "fb-17991_48189",
+          "name": "R. Lauritsen",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "D"
+        }
+      ],
+      "seasonStats": {
+        "form": "LLWLL",
+        "played": 14,
+        "goalsForAvg": 1.2,
+        "goalsAgainstAvg": 1.7,
+        "cleanSheetPct": 0.286,
+        "failedToScorePct": 0.214,
+        "mostUsedFormation": "3-4-2-1"
+      }
+    },
+    {
+      "teamId": "fb-5046",
+      "attack": 0.979,
+      "defence": 1.212,
+      "cornersMean": 2.86,
+      "cornersSize": 8.0,
+      "cardsMean": 2.71,
+      "cardsSize": 26.82,
+      "players": [
+        {
+          "id": "fb-5046_626395",
+          "name": "P. Kaloutsikidis",
+          "goalShare": 0.0,
+          "expectedMinutes": 88,
+          "cardRate": 0.071,
+          "pos": "D"
+        },
+        {
+          "id": "fb-5046_26653",
+          "name": "S. Stroungis",
+          "goalShare": 0.048,
+          "expectedMinutes": 86,
+          "cardRate": 0.143,
+          "pos": "D"
+        },
+        {
+          "id": "fb-5046_10488",
+          "name": "Rodrigues",
+          "goalShare": 0.0,
+          "expectedMinutes": 88,
+          "cardRate": 0.231,
+          "pos": "D"
+        },
+        {
+          "id": "fb-5046_38805",
+          "name": "A. Mendes Moreira",
+          "goalShare": 0.0,
+          "expectedMinutes": 77,
+          "cardRate": 0.071,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5046_567775",
+          "name": "E. Hamza",
+          "goalShare": 0.095,
+          "expectedMinutes": 78,
+          "cardRate": 0.077,
+          "pos": "F"
+        },
+        {
+          "id": "fb-5046_1559",
+          "name": "Julio Alonso",
+          "goalShare": 0.0,
+          "expectedMinutes": 75,
+          "cardRate": 0.308,
+          "pos": "D"
+        },
+        {
+          "id": "fb-5046_289477",
+          "name": "G. Piñeiro",
+          "goalShare": 0.0,
+          "expectedMinutes": 83,
+          "cardRate": 0.364,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5046_25570",
+          "name": "I. Gelios",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "G"
+        },
+        {
+          "id": "fb-5046_408201",
+          "name": "D. Diarra",
+          "goalShare": 0.095,
+          "expectedMinutes": 65,
+          "cardRate": 0.231,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5046_52683",
+          "name": "J. Bolívar",
+          "goalShare": 0.19,
+          "expectedMinutes": 60,
+          "cardRate": 0.417,
+          "pos": "F"
+        },
+        {
+          "id": "fb-5046_98845",
+          "name": "D. Kurminowski",
+          "goalShare": 0.333,
+          "expectedMinutes": 59,
+          "cardRate": 0.2,
+          "pos": "F"
+        },
+        {
+          "id": "fb-5046_840",
+          "name": "A. Sigurðsson",
+          "goalShare": 0.048,
+          "expectedMinutes": 66,
+          "cardRate": 0.125,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5046_6436",
+          "name": "J. Cataldi",
+          "goalShare": 0.0,
+          "expectedMinutes": 42,
+          "cardRate": 0.2,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5046_58778",
+          "name": "J. Bonetto",
+          "goalShare": 0.0,
+          "expectedMinutes": 37,
+          "cardRate": 0.1,
+          "pos": "F"
+        },
+        {
+          "id": "fb-5046_2815",
+          "name": "N. Vasiljević",
+          "goalShare": 0.0,
+          "expectedMinutes": 90,
+          "cardRate": 0.0,
+          "pos": "G"
+        },
+        {
+          "id": "fb-5046_26733",
+          "name": "I. Chatzitheodoridis",
+          "goalShare": 0.0,
+          "expectedMinutes": 39,
+          "cardRate": 0.333,
+          "pos": "D"
+        },
+        {
+          "id": "fb-5046_13677",
+          "name": "M. Carreazo",
+          "goalShare": 0.048,
+          "expectedMinutes": 46,
+          "cardRate": 0.143,
+          "pos": "M"
+        },
+        {
+          "id": "fb-5046_306578",
+          "name": "K. Vargas",
+          "goalShare": 0.143,
+          "expectedMinutes": 77,
+          "cardRate": 0.0,
+          "pos": "M"
+        }
+      ],
+      "seasonStats": {
+        "form": "DLDWW",
+        "played": 14,
+        "goalsForAvg": 1.6,
+        "goalsAgainstAvg": 1.7,
+        "cleanSheetPct": 0.0,
+        "failedToScorePct": 0.286,
+        "mostUsedFormation": "4-2-3-1"
+      }
+    }
+  ]
+}

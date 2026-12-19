@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "league": "Scottish Premiership",
+  "sport": "football",
+  "topFinishLabel": "Top 4",
+  "recordLabel": "Pts",
+  "entries": [
+    {
+      "teamId": "fb-247",
+      "title": 0.478,
+      "lastWeek": 0.478,
+      "topFinish": 1.0,
+      "relegation": 0.0,
+      "record": "40"
+    },
+    {
+      "teamId": "fb-257",
+      "title": 0.465,
+      "lastWeek": 0.465,
+      "topFinish": 1.0,
+      "relegation": 0.0,
+      "record": "42"
+    },
+    {
+      "teamId": "fb-254",
+      "title": 0.057,
+      "lastWeek": 0.057,
+      "topFinish": 0.997,
+      "relegation": 0.0,
+      "record": "35"
+    },
+    {
+      "teamId": "fb-1389",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.516,
+      "relegation": 0.032,
+      "record": "26"
+    },
+    {
+      "teamId": "fb-1386",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.192,
+      "relegation": 0.119,
+      "record": "23"
+    },
+    {
+      "teamId": "fb-258",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.048,
+      "relegation": 0.377,
+      "record": "20"
+    },
+    {
+      "teamId": "fb-253",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.04,
+      "relegation": 0.387,
+      "record": "20"
+    },
+    {
+      "teamId": "fb-251",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.036,
+      "relegation": 0.403,
+      "record": "20"
+    },
+    {
+      "teamId": "fb-252",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.021,
+      "relegation": 0.5,
+      "record": "18"
+    },
+    {
+      "teamId": "fb-250",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.014,
+      "relegation": 0.604,
+      "record": "18"
+    },
+    {
+      "teamId": "fb-256",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.043,
+      "relegation": 0.34,
+      "record": "17"
+    },
+    {
+      "teamId": "fb-249",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.093,
+      "relegation": 0.238,
+      "record": "17"
+    }
+  ]
+}
