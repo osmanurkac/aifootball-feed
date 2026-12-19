@@ -9,7 +9,7 @@
       "kickoff": "2026-12-19T12:30:00+00:00",
       "homeTeamId": "fb-55",
       "awayTeamId": "fb-34",
-      "status": "scheduled",
+      "status": "finished",
       "featured": true,
       "upset": false,
       "unavailable": [
@@ -77,6 +77,10 @@
         "confidence": "low",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-17T12:51:00Z"
+      },
+      "finalScore": {
+        "home": 1,
+        "away": 4
       }
     },
     {
@@ -87,7 +91,7 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-35",
       "awayTeamId": "fb-1346",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -143,7 +147,23 @@
         "confidence": "low",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:25:00Z"
-      }
+      },
+      "finalScore": {
+        "home": 0,
+        "away": 0
+      },
+      "liveClock": "40'",
+      "events": [
+        {
+          "minute": 27,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-1346",
+          "player": "Caleb Yirenkyi",
+          "assist": null
+        }
+      ]
     },
     {
       "id": "premier_league-1557524",
@@ -153,7 +173,7 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-50",
       "awayTeamId": "fb-64",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -225,7 +245,23 @@
         "confidence": "medium",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:24:51Z"
-      }
+      },
+      "finalScore": {
+        "home": 0,
+        "away": 0
+      },
+      "liveClock": "39'",
+      "events": [
+        {
+          "minute": 35,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-64",
+          "player": "Sorba Thomas",
+          "assist": null
+        }
+      ]
     },
     {
       "id": "premier_league-1557522",
@@ -235,7 +271,7 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-63",
       "awayTeamId": "fb-36",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -303,7 +339,32 @@
         "confidence": "medium",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:24:49Z"
-      }
+      },
+      "finalScore": {
+        "home": 0,
+        "away": 0
+      },
+      "liveClock": "40'",
+      "events": [
+        {
+          "minute": 9,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-63",
+          "player": "Nico Elvedi",
+          "assist": null
+        },
+        {
+          "minute": 32,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-36",
+          "player": "Antonee Robinson",
+          "assist": null
+        }
+      ]
     },
     {
       "id": "premier_league-1557523",
@@ -1313,7 +1374,7 @@
       "kickoff": "2026-12-19T13:00:00+00:00",
       "homeTeamId": "fb-536",
       "awayTeamId": "fb-4665",
-      "status": "scheduled",
+      "status": "finished",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -1395,6 +1456,10 @@
         "confidence": "low",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:25:00Z"
+      },
+      "finalScore": {
+        "home": 4,
+        "away": 0
       }
     },
     {
@@ -1405,7 +1470,7 @@
       "kickoff": "2026-12-19T15:15:00+00:00",
       "homeTeamId": "fb-532",
       "awayTeamId": "fb-540",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -1467,7 +1532,23 @@
         "confidence": "medium",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:25:02Z"
-      }
+      },
+      "finalScore": {
+        "home": 0,
+        "away": 1
+      },
+      "liveClock": "22'",
+      "events": [
+        {
+          "minute": 9,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-540",
+          "player": "Roberto Fernández Jaén",
+          "assist": "Bryan Zaragoza"
+        }
+      ]
     },
     {
       "id": "laliga-1570499",
@@ -2477,7 +2558,7 @@
       "kickoff": "2026-12-19T14:00:00+00:00",
       "homeTeamId": "fb-488",
       "awayTeamId": "fb-523",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -2545,7 +2626,176 @@
         "confidence": "low",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:25:25Z"
-      }
+      },
+      "finalScore": {
+        "home": 1,
+        "away": 1
+      },
+      "liveClock": "83'",
+      "events": [
+        {
+          "minute": -5,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-523",
+          "player": "Adrián Bernabé García",
+          "assist": null
+        },
+        {
+          "minute": 29,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-523",
+          "player": "Pontus Almqvist",
+          "assist": null
+        },
+        {
+          "minute": 31,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 1",
+          "teamId": "fb-523",
+          "player": "Pontus Almqvist",
+          "assist": "Ousmane Diallo"
+        },
+        {
+          "minute": 40,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-523",
+          "player": "Emanuele Valeri",
+          "assist": "Enrico Delprato"
+        },
+        {
+          "minute": 51,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-488",
+          "player": "Domenico Berardi",
+          "assist": null
+        },
+        {
+          "minute": 54,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-523",
+          "player": "Mandela Keita",
+          "assist": null
+        },
+        {
+          "minute": 59,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-523",
+          "player": "Nesta Elphege",
+          "assist": null
+        },
+        {
+          "minute": 59,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 2",
+          "teamId": "fb-523",
+          "player": "Hans Nicolussi Caviglia",
+          "assist": "Vincent Sierro"
+        },
+        {
+          "minute": 59,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 3",
+          "teamId": "fb-523",
+          "player": "Adrián Bernabé García",
+          "assist": "Christian Ordóñez"
+        },
+        {
+          "minute": 60,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 4",
+          "teamId": "fb-523",
+          "player": "Simone Lontani",
+          "assist": "El Bilal Toure"
+        },
+        {
+          "minute": 61,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 1",
+          "teamId": "fb-488",
+          "player": "Domenico Berardi",
+          "assist": "Cristian Volpato"
+        },
+        {
+          "minute": 64,
+          "extra": null,
+          "type": "Var",
+          "detail": "Penalty confirmed",
+          "teamId": "fb-488",
+          "player": "Cristian Volpato",
+          "assist": null
+        },
+        {
+          "minute": 68,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Penalty",
+          "teamId": "fb-488",
+          "player": "Sebastiano Esposito",
+          "assist": null
+        },
+        {
+          "minute": 76,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-523",
+          "player": "Christian Ordóñez",
+          "assist": null
+        },
+        {
+          "minute": 77,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 2",
+          "teamId": "fb-488",
+          "player": "Rafael Obrador",
+          "assist": "Josh Doig"
+        },
+        {
+          "minute": 77,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 3",
+          "teamId": "fb-488",
+          "player": "Armand Lauriente",
+          "assist": "Benjamin Dominguez"
+        },
+        {
+          "minute": 79,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-488",
+          "player": "Benjamin Dominguez",
+          "assist": null
+        },
+        {
+          "minute": 81,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-523",
+          "player": "Vincent Sierro",
+          "assist": null
+        }
+      ]
     },
     {
       "id": "serie_a-1550237",
@@ -4429,7 +4679,7 @@
       "kickoff": "2026-12-19T14:30:00+00:00",
       "homeTeamId": "fb-164",
       "awayTeamId": "fb-192",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -4507,7 +4757,59 @@
         "confidence": "medium",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:25:13Z"
-      }
+      },
+      "finalScore": {
+        "home": 2,
+        "away": 1
+      },
+      "liveClock": "51'",
+      "events": [
+        {
+          "minute": 4,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-164",
+          "player": "Phillip Tietz",
+          "assist": "Phillipp Mwene"
+        },
+        {
+          "minute": 11,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-164",
+          "player": "Stefan Posch",
+          "assist": "Eric Martel"
+        },
+        {
+          "minute": 21,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-192",
+          "player": "Said El Mala",
+          "assist": "Jahmai Simpson-Pusey"
+        },
+        {
+          "minute": 26,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 1",
+          "teamId": "fb-164",
+          "player": "Silvan Widmer",
+          "assist": "Rael Nakuzola"
+        },
+        {
+          "minute": 37,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-164",
+          "player": "Fabio Gruber",
+          "assist": null
+        }
+      ]
     },
     {
       "id": "bundesliga-1575259",
@@ -4517,7 +4819,7 @@
       "kickoff": "2026-12-19T14:30:00+00:00",
       "homeTeamId": "fb-168",
       "awayTeamId": "fb-169",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -4565,7 +4867,32 @@
         "confidence": "medium",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:25:11Z"
-      }
+      },
+      "finalScore": {
+        "home": 1,
+        "away": 0
+      },
+      "liveClock": "51'",
+      "events": [
+        {
+          "minute": 11,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-168",
+          "player": "Afonso Moreira",
+          "assist": "Moussa Diaby"
+        },
+        {
+          "minute": 45,
+          "extra": 2,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-168",
+          "player": "Equi Fernández",
+          "assist": null
+        }
+      ]
     },
     {
       "id": "bundesliga-1575261",
@@ -4575,7 +4902,7 @@
       "kickoff": "2026-12-19T14:30:00+00:00",
       "homeTeamId": "fb-170",
       "awayTeamId": "fb-185",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -4625,7 +4952,41 @@
         "confidence": "medium",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:25:19Z"
-      }
+      },
+      "finalScore": {
+        "home": 0,
+        "away": 1
+      },
+      "liveClock": "53'",
+      "events": [
+        {
+          "minute": 20,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-185",
+          "player": "Steffen Tigges",
+          "assist": null
+        },
+        {
+          "minute": 40,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 1",
+          "teamId": "fb-185",
+          "player": "Steffen Tigges",
+          "assist": "Marvin Pieringer"
+        },
+        {
+          "minute": 51,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-185",
+          "player": "Stefano Marino",
+          "assist": null
+        }
+      ]
     },
     {
       "id": "bundesliga-1575264",
@@ -4635,7 +4996,7 @@
       "kickoff": "2026-12-19T14:30:00+00:00",
       "homeTeamId": "fb-1660",
       "awayTeamId": "fb-175",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -4689,7 +5050,32 @@
         "confidence": "medium",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:25:18Z"
-      }
+      },
+      "finalScore": {
+        "home": 0,
+        "away": 1
+      },
+      "liveClock": "51'",
+      "events": [
+        {
+          "minute": 40,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-175",
+          "player": "Alexander Rossing-Lelesiit",
+          "assist": null
+        },
+        {
+          "minute": 49,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-175",
+          "player": "Albert Grönbaek",
+          "assist": "Zakaria El Ouahdi"
+        }
+      ]
     },
     {
       "id": "bundesliga-1575258",
@@ -6353,7 +6739,7 @@
       "kickoff": "2026-12-19T13:00:00+00:00",
       "homeTeamId": "fb-564",
       "awayTeamId": "fb-1009",
-      "status": "scheduled",
+      "status": "finished",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -6425,6 +6811,10 @@
         "confidence": "low",
         "model": "claude-haiku-5-5",
         "generatedAt": "2026-12-18T12:25:01Z"
+      },
+      "finalScore": {
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -7202,12 +7592,11 @@
       "featured": false,
       "upset": false,
       "unavailable": null,
-      "status": "live",
+      "status": "finished",
       "finalScore": {
         "home": 1,
         "away": 0
       },
-      "liveClock": "45'",
       "events": [
         {
           "minute": 38,
@@ -9073,7 +9462,7 @@
       "kickoff": "2026-12-19T15:30:00+00:00",
       "homeTeamId": "fb-196",
       "awayTeamId": "fb-201",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -9100,6 +9489,22 @@
         {
           "id": "fb-201_335633",
           "name": "Weslley Patati"
+        }
+      ],
+      "finalScore": {
+        "home": 1,
+        "away": 0
+      },
+      "liveClock": "10'",
+      "events": [
+        {
+          "minute": 3,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-196",
+          "player": "Irakli Yegoian",
+          "assist": "Aymen sliti"
         }
       ]
     },
@@ -10664,7 +11069,7 @@
       "kickoff": "2026-12-19T12:30:00+00:00",
       "homeTeamId": "fb-38",
       "awayTeamId": "fb-68",
-      "status": "scheduled",
+      "status": "finished",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -10692,7 +11097,11 @@
           "id": "fb-68_19064",
           "name": "A. Famewo"
         }
-      ]
+      ],
+      "finalScore": {
+        "home": 3,
+        "away": 2
+      }
     },
     {
       "id": "championship-1563335",
@@ -10702,7 +11111,7 @@
       "kickoff": "2026-12-19T12:30:00+00:00",
       "homeTeamId": "fb-54",
       "awayTeamId": "fb-48",
-      "status": "scheduled",
+      "status": "finished",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -10722,7 +11131,11 @@
           "id": "fb-54_167656",
           "name": "M. Leonard"
         }
-      ]
+      ],
+      "finalScore": {
+        "home": 0,
+        "away": 2
+      }
     },
     {
       "id": "championship-1563336",
@@ -10732,7 +11145,7 @@
       "kickoff": "2026-12-19T12:30:00+00:00",
       "homeTeamId": "fb-56",
       "awayTeamId": "fb-43",
-      "status": "scheduled",
+      "status": "finished",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -10744,7 +11157,11 @@
           "id": "fb-56_180556",
           "name": "L. Tolaj"
         }
-      ]
+      ],
+      "finalScore": {
+        "home": 1,
+        "away": 4
+      }
     },
     {
       "id": "championship-1563340",
@@ -10754,7 +11171,7 @@
       "kickoff": "2026-12-19T12:30:00+00:00",
       "homeTeamId": "fb-58",
       "awayTeamId": "fb-1335",
-      "status": "scheduled",
+      "status": "finished",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -10774,7 +11191,11 @@
           "id": "fb-1335_283144",
           "name": "C. Sichenje"
         }
-      ]
+      ],
+      "finalScore": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "championship-1563343",
@@ -10784,7 +11205,7 @@
       "kickoff": "2026-12-19T12:30:00+00:00",
       "homeTeamId": "fb-76",
       "awayTeamId": "fb-59",
-      "status": "scheduled",
+      "status": "finished",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -10804,7 +11225,11 @@
           "id": "fb-76_68441",
           "name": "Gonçalo Franco"
         }
-      ]
+      ],
+      "finalScore": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "championship-1563342",
@@ -10814,7 +11239,7 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-41",
       "awayTeamId": "fb-67",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -10834,6 +11259,40 @@
           "id": "fb-67_17756",
           "name": "O. Afolayan"
         }
+      ],
+      "finalScore": {
+        "home": 1,
+        "away": 1
+      },
+      "liveClock": "40'",
+      "events": [
+        {
+          "minute": 11,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-67",
+          "player": "Gady Beyuku",
+          "assist": "Yuki Ohashi"
+        },
+        {
+          "minute": 15,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-41",
+          "player": "Cyle Larin",
+          "assist": "Finn Azaz"
+        },
+        {
+          "minute": 30,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 1",
+          "teamId": "fb-41",
+          "player": "Welington",
+          "assist": "Mads Roerslev"
+        }
       ]
     },
     {
@@ -10844,7 +11303,7 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-44",
       "awayTeamId": "fb-75",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -10856,6 +11315,40 @@
           "id": "fb-44_18957",
           "name": "M. Obafemi"
         }
+      ],
+      "finalScore": {
+        "home": 0,
+        "away": 2
+      },
+      "liveClock": "40'",
+      "events": [
+        {
+          "minute": 18,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 1",
+          "teamId": "fb-44",
+          "player": "Reo Hatate",
+          "assist": "Ugo Raghouber"
+        },
+        {
+          "minute": 23,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-75",
+          "player": "Ben Wilmot",
+          "assist": "Jack Mcglynn"
+        },
+        {
+          "minute": 32,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-75",
+          "player": "Bosun Lawal",
+          "assist": null
+        }
       ]
     },
     {
@@ -10866,7 +11359,7 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-69",
       "awayTeamId": "fb-1379",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -10878,6 +11371,40 @@
           "id": "fb-1379_17438",
           "name": "C. McGrandles"
         }
+      ],
+      "finalScore": {
+        "home": 0,
+        "away": 0
+      },
+      "liveClock": "40'",
+      "events": [
+        {
+          "minute": 20,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-69",
+          "player": "Bobby Clark",
+          "assist": null
+        },
+        {
+          "minute": 24,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-69",
+          "player": "Oscar Fraulo",
+          "assist": null
+        },
+        {
+          "minute": 31,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-1379",
+          "player": "Ivan Varfolomeev",
+          "assist": null
+        }
       ]
     },
     {
@@ -10888,7 +11415,7 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-70",
       "awayTeamId": "fb-1355",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -10900,6 +11427,40 @@
           "id": "fb-1355_20138",
           "name": "C. Ogilvie"
         }
+      ],
+      "finalScore": {
+        "home": 0,
+        "away": 0
+      },
+      "liveClock": "41'",
+      "events": [
+        {
+          "minute": 7,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-1355",
+          "player": "Iyad Mohamed",
+          "assist": null
+        },
+        {
+          "minute": 17,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-1355",
+          "player": "Odin Bailey",
+          "assist": null
+        },
+        {
+          "minute": 20,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 1",
+          "teamId": "fb-1355",
+          "player": "Iyad Mohamed",
+          "assist": "Rocco Robert Shein"
+        }
       ]
     },
     {
@@ -10910,13 +11471,38 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-71",
       "awayTeamId": "fb-39",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
         {
           "id": "fb-39_2887",
           "name": "R. Jiménez"
+        }
+      ],
+      "finalScore": {
+        "home": 0,
+        "away": 1
+      },
+      "liveClock": "39'",
+      "events": [
+        {
+          "minute": 3,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-39",
+          "player": "Rodrigo Gomes",
+          "assist": null
+        },
+        {
+          "minute": 20,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-71",
+          "player": "Benjamin Chrisene",
+          "assist": null
         }
       ]
     },
@@ -10928,7 +11514,7 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-1837",
       "awayTeamId": "fb-72",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
       "unavailable": [
@@ -10951,6 +11537,22 @@
         {
           "id": "fb-1837_17668",
           "name": "C. O&apos;Hare"
+        }
+      ],
+      "finalScore": {
+        "home": 0,
+        "away": 0
+      },
+      "liveClock": "40'",
+      "events": [
+        {
+          "minute": 27,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-72",
+          "player": "Boy Kemper",
+          "assist": null
         }
       ]
     },
@@ -13806,10 +14408,14 @@
       "kickoff": "2026-12-19T13:00:00+00:00",
       "homeTeamId": "fb-1001",
       "awayTeamId": "fb-3569",
-      "status": "scheduled",
+      "status": "finished",
       "featured": false,
       "upset": false,
-      "unavailable": []
+      "unavailable": [],
+      "finalScore": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "efl_1lig-1585871",
@@ -13819,10 +14425,14 @@
       "kickoff": "2026-12-19T13:00:00+00:00",
       "homeTeamId": "fb-7402",
       "awayTeamId": "fb-3584",
-      "status": "scheduled",
+      "status": "finished",
       "featured": false,
       "upset": false,
-      "unavailable": []
+      "unavailable": [],
+      "finalScore": {
+        "home": 8,
+        "away": 1
+      }
     },
     {
       "id": "efl_1lig-1585874",
@@ -14631,12 +15241,11 @@
       "featured": false,
       "upset": false,
       "unavailable": null,
-      "status": "live",
+      "status": "finished",
       "finalScore": {
-        "home": 1,
+        "home": 3,
         "away": 2
       },
-      "liveClock": "59'",
       "events": [
         {
           "minute": 29,
@@ -14868,10 +15477,35 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-738",
       "awayTeamId": "fb-266",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
-      "unavailable": []
+      "unavailable": [],
+      "finalScore": {
+        "home": 0,
+        "away": 1
+      },
+      "liveClock": "40'",
+      "events": [
+        {
+          "minute": 21,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-738",
+          "player": "Moïse Elohim Victoire Kaboré",
+          "assist": null
+        },
+        {
+          "minute": 29,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-266",
+          "player": "Simion Michez",
+          "assist": "Dennis Praet"
+        }
+      ]
     },
     {
       "id": "jupiler-1558709",
@@ -15735,10 +16369,44 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-249",
       "awayTeamId": "fb-258",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
-      "unavailable": []
+      "unavailable": [],
+      "finalScore": {
+        "home": 2,
+        "away": 0
+      },
+      "liveClock": "38'",
+      "events": [
+        {
+          "minute": 21,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-258",
+          "player": "Jason Holt",
+          "assist": null
+        },
+        {
+          "minute": 34,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-249",
+          "player": "Owen Elding",
+          "assist": "Jordan Obita"
+        },
+        {
+          "minute": 37,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-249",
+          "player": "Owen Elding",
+          "assist": null
+        }
+      ]
     },
     {
       "id": "eredivisie_scot-1556741",
@@ -15748,10 +16416,35 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-251",
       "awayTeamId": "fb-1389",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
-      "unavailable": []
+      "unavailable": [],
+      "finalScore": {
+        "home": 2,
+        "away": 0
+      },
+      "liveClock": "41'",
+      "events": [
+        {
+          "minute": 13,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-251",
+          "player": "Fraser Taylor",
+          "assist": "Ismeal Kabia"
+        },
+        {
+          "minute": 26,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-251",
+          "player": "Henry Fieldson",
+          "assist": null
+        }
+      ]
     },
     {
       "id": "eredivisie_scot-1556739",
@@ -15761,10 +16454,44 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-256",
       "awayTeamId": "fb-253",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
-      "unavailable": []
+      "unavailable": [],
+      "finalScore": {
+        "home": 1,
+        "away": 0
+      },
+      "liveClock": "39'",
+      "events": [
+        {
+          "minute": 8,
+          "extra": null,
+          "type": "Var",
+          "detail": "Penalty confirmed",
+          "teamId": "fb-253",
+          "player": "Joe Westley",
+          "assist": null
+        },
+        {
+          "minute": 25,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 1",
+          "teamId": "fb-256",
+          "player": "Joe Hodge",
+          "assist": "Tom Sparrow"
+        },
+        {
+          "minute": 37,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Own Goal",
+          "teamId": "fb-256",
+          "player": "Owen Goodman",
+          "assist": null
+        }
+      ]
     },
     {
       "id": "eredivisie_scot-1556737",
@@ -15774,10 +16501,35 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-1386",
       "awayTeamId": "fb-250",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
-      "unavailable": []
+      "unavailable": [],
+      "finalScore": {
+        "home": 0,
+        "away": 0
+      },
+      "liveClock": "39'",
+      "events": [
+        {
+          "minute": 16,
+          "extra": null,
+          "type": "Var",
+          "detail": "Goal cancelled",
+          "teamId": "fb-1386",
+          "player": "Jesse Randall",
+          "assist": null
+        },
+        {
+          "minute": 34,
+          "extra": null,
+          "type": "subst",
+          "detail": "Substitution 1",
+          "teamId": "fb-250",
+          "player": "George Stanger",
+          "assist": "Michael-John Kamson-Kamara"
+        }
+      ]
     },
     {
       "id": "eredivisie_scot-1556736",
@@ -16255,10 +17007,53 @@
       "kickoff": "2026-12-19T15:00:00+00:00",
       "homeTeamId": "fb-2110",
       "awayTeamId": "fb-957",
-      "status": "scheduled",
+      "status": "live",
       "featured": false,
       "upset": false,
-      "unavailable": []
+      "unavailable": [],
+      "finalScore": {
+        "home": 1,
+        "away": 2
+      },
+      "liveClock": "40'",
+      "events": [
+        {
+          "minute": 7,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-957",
+          "player": "Moses David Cobnan",
+          "assist": "Alexandru Grigoraş Pantea"
+        },
+        {
+          "minute": 22,
+          "extra": null,
+          "type": "Card",
+          "detail": "Yellow Card",
+          "teamId": "fb-2110",
+          "player": "Yvan Neyou Noupa",
+          "assist": null
+        },
+        {
+          "minute": 31,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-957",
+          "player": "Moses David Cobnan",
+          "assist": "Agustin Urzi"
+        },
+        {
+          "minute": 34,
+          "extra": null,
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "teamId": "fb-2110",
+          "player": "Jan Hurtado",
+          "assist": "Matías Nahuel González"
+        }
+      ]
     },
     {
       "id": "super_league_gr-1593388",
