@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "league": "Scottish Premiership",
+  "sport": "football",
+  "topFinishLabel": "Top 4",
+  "recordLabel": "Pts",
+  "entries": [
+    {
+      "teamId": "fb-257",
+      "title": 0.503,
+      "lastWeek": 0.503,
+      "topFinish": 1.0,
+      "relegation": 0.0,
+      "record": "45"
+    },
+    {
+      "teamId": "fb-247",
+      "title": 0.481,
+      "lastWeek": 0.481,
+      "topFinish": 1.0,
+      "relegation": 0.0,
+      "record": "43"
+    },
+    {
+      "teamId": "fb-254",
+      "title": 0.016,
+      "lastWeek": 0.016,
+      "topFinish": 0.995,
+      "relegation": 0.0,
+      "record": "35"
+    },
+    {
+      "teamId": "fb-1389",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.478,
+      "relegation": 0.026,
+      "record": "27"
+    },
+    {
+      "teamId": "fb-1386",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.271,
+      "relegation": 0.06,
+      "record": "26"
+    },
+    {
+      "teamId": "fb-258",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.052,
+      "relegation": 0.327,
+      "record": "21"
+    },
+    {
+      "teamId": "fb-251",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.032,
+      "relegation": 0.383,
+      "record": "21"
+    },
+    {
+      "teamId": "fb-256",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.064,
+      "relegation": 0.242,
+      "record": "20"
+    },
+    {
+      "teamId": "fb-253",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.024,
+      "relegation": 0.459,
+      "record": "20"
+    },
+    {
+      "teamId": "fb-249",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.063,
+      "relegation": 0.278,
+      "record": "18"
+    },
+    {
+      "teamId": "fb-252",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.014,
+      "relegation": 0.549,
+      "record": "18"
+    },
+    {
+      "teamId": "fb-250",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.006,
+      "relegation": 0.677,
+      "record": "18"
+    }
+  ]
+}

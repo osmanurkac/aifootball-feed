@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "league": "Championship",
+  "sport": "football",
+  "topFinishLabel": "Top 4",
+  "recordLabel": "Pts",
+  "entries": [
+    {
+      "teamId": "fb-70",
+      "title": 0.497,
+      "lastWeek": 0.497,
+      "topFinish": 0.868,
+      "relegation": 0.0,
+      "record": "45"
+    },
+    {
+      "teamId": "fb-60",
+      "title": 0.135,
+      "lastWeek": 0.135,
+      "topFinish": 0.595,
+      "relegation": 0.0,
+      "record": "42"
+    },
+    {
+      "teamId": "fb-39",
+      "title": 0.131,
+      "lastWeek": 0.131,
+      "topFinish": 0.566,
+      "relegation": 0.0,
+      "record": "42"
+    },
+    {
+      "teamId": "fb-41",
+      "title": 0.068,
+      "lastWeek": 0.068,
+      "topFinish": 0.432,
+      "relegation": 0.0,
+      "record": "35"
+    },
+    {
+      "teamId": "fb-75",
+      "title": 0.065,
+      "lastWeek": 0.065,
+      "topFinish": 0.414,
+      "relegation": 0.0,
+      "record": "42"
+    },
+    {
+      "teamId": "fb-54",
+      "title": 0.03,
+      "lastWeek": 0.03,
+      "topFinish": 0.253,
+      "relegation": 0.001,
+      "record": "36"
+    },
+    {
+      "teamId": "fb-48",
+      "title": 0.018,
+      "lastWeek": 0.018,
+      "topFinish": 0.181,
+      "relegation": 0.002,
+      "record": "34"
+    },
+    {
+      "teamId": "fb-62",
+      "title": 0.015,
+      "lastWeek": 0.015,
+      "topFinish": 0.153,
+      "relegation": 0.003,
+      "record": "32"
+    },
+    {
+      "teamId": "fb-76",
+      "title": 0.014,
+      "lastWeek": 0.014,
+      "topFinish": 0.17,
+      "relegation": 0.001,
+      "record": "35"
+    },
+    {
+      "teamId": "fb-71",
+      "title": 0.013,
+      "lastWeek": 0.013,
+      "topFinish": 0.151,
+      "relegation": 0.002,
+      "record": "32"
+    },
+    {
+      "teamId": "fb-1837",
+      "title": 0.006,
+      "lastWeek": 0.006,
+      "topFinish": 0.088,
+      "relegation": 0.005,
+      "record": "32"
+    },
+    {
+      "teamId": "fb-72",
+      "title": 0.005,
+      "lastWeek": 0.005,
+      "topFinish": 0.058,
+      "relegation": 0.011,
+      "record": "32"
+    },
+    {
+      "teamId": "fb-68",
+      "title": 0.001,
+      "lastWeek": 0.001,
+      "topFinish": 0.015,
+      "relegation": 0.043,
+      "record": "30"
+    },
+    {
+      "teamId": "fb-1355",
+      "title": 0.001,
+      "lastWeek": 0.001,
+      "topFinish": 0.013,
+      "relegation": 0.036,
+      "record": "29"
+    },
+    {
+      "teamId": "fb-67",
+      "title": 0.001,
+      "lastWeek": 0.001,
+      "topFinish": 0.017,
+      "relegation": 0.031,
+      "record": "29"
+    },
+    {
+      "teamId": "fb-43",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.012,
+      "relegation": 0.063,
+      "record": "28"
+    },
+    {
+      "teamId": "fb-1335",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.001,
+      "relegation": 0.186,
+      "record": "25"
+    },
+    {
+      "teamId": "fb-58",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.009,
+      "relegation": 0.073,
+      "record": "24"
+    },
+    {
+      "teamId": "fb-1379",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.461,
+      "record": "21"
+    },
+    {
+      "teamId": "fb-38",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.425,
+      "record": "20"
+    },
+    {
+      "teamId": "fb-69",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.001,
+      "relegation": 0.34,
+      "record": "19"
+    },
+    {
+      "teamId": "fb-56",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.423,
+      "record": "19"
+    },
+    {
+      "teamId": "fb-44",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.001,
+      "relegation": 0.231,
+      "record": "17"
+    },
+    {
+      "teamId": "fb-59",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.664,
+      "record": "15"
+    }
+  ]
+}

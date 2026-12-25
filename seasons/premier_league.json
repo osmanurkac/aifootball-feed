@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "league": "Premier League",
+  "sport": "football",
+  "topFinishLabel": "Top 4",
+  "recordLabel": "Pts",
+  "entries": [
+    {
+      "teamId": "fb-42",
+      "title": 0.716,
+      "lastWeek": 0.716,
+      "topFinish": 0.978,
+      "relegation": 0.0,
+      "record": "37"
+    },
+    {
+      "teamId": "fb-50",
+      "title": 0.156,
+      "lastWeek": 0.156,
+      "topFinish": 0.814,
+      "relegation": 0.0,
+      "record": "31"
+    },
+    {
+      "teamId": "fb-51",
+      "title": 0.051,
+      "lastWeek": 0.051,
+      "topFinish": 0.597,
+      "relegation": 0.0,
+      "record": "30"
+    },
+    {
+      "teamId": "fb-40",
+      "title": 0.046,
+      "lastWeek": 0.046,
+      "topFinish": 0.562,
+      "relegation": 0.0,
+      "record": "29"
+    },
+    {
+      "teamId": "fb-55",
+      "title": 0.009,
+      "lastWeek": 0.009,
+      "topFinish": 0.256,
+      "relegation": 0.002,
+      "record": "25"
+    },
+    {
+      "teamId": "fb-63",
+      "title": 0.006,
+      "lastWeek": 0.006,
+      "topFinish": 0.178,
+      "relegation": 0.002,
+      "record": "27"
+    },
+    {
+      "teamId": "fb-66",
+      "title": 0.006,
+      "lastWeek": 0.006,
+      "topFinish": 0.173,
+      "relegation": 0.002,
+      "record": "25"
+    },
+    {
+      "teamId": "fb-34",
+      "title": 0.005,
+      "lastWeek": 0.005,
+      "topFinish": 0.15,
+      "relegation": 0.003,
+      "record": "25"
+    },
+    {
+      "teamId": "fb-49",
+      "title": 0.003,
+      "lastWeek": 0.003,
+      "topFinish": 0.118,
+      "relegation": 0.005,
+      "record": "23"
+    },
+    {
+      "teamId": "fb-35",
+      "title": 0.002,
+      "lastWeek": 0.002,
+      "topFinish": 0.085,
+      "relegation": 0.008,
+      "record": "23"
+    },
+    {
+      "teamId": "fb-64",
+      "title": 0.001,
+      "lastWeek": 0.001,
+      "topFinish": 0.047,
+      "relegation": 0.017,
+      "record": "24"
+    },
+    {
+      "teamId": "fb-47",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.015,
+      "relegation": 0.069,
+      "record": "20"
+    },
+    {
+      "teamId": "fb-65",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.013,
+      "relegation": 0.062,
+      "record": "18"
+    },
+    {
+      "teamId": "fb-45",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.009,
+      "relegation": 0.093,
+      "record": "18"
+    },
+    {
+      "teamId": "fb-1346",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.001,
+      "relegation": 0.471,
+      "record": "16"
+    },
+    {
+      "teamId": "fb-746",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.001,
+      "relegation": 0.327,
+      "record": "14"
+    },
+    {
+      "teamId": "fb-36",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.001,
+      "relegation": 0.321,
+      "record": "13"
+    },
+    {
+      "teamId": "fb-52",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.486,
+      "record": "12"
+    },
+    {
+      "teamId": "fb-57",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.815,
+      "record": "12"
+    },
+    {
+      "teamId": "fb-33",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.001,
+      "relegation": 0.317,
+      "record": "11"
+    }
+  ]
+}

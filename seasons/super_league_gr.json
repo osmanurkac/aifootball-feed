@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "league": "Super League",
+  "sport": "football",
+  "topFinishLabel": "Top 4",
+  "recordLabel": "Pts",
+  "entries": [
+    {
+      "teamId": "fb-617",
+      "title": 0.719,
+      "lastWeek": 0.719,
+      "topFinish": 1.0,
+      "relegation": 0.0,
+      "record": "42"
+    },
+    {
+      "teamId": "fb-553",
+      "title": 0.178,
+      "lastWeek": 0.178,
+      "topFinish": 0.994,
+      "relegation": 0.0,
+      "record": "36"
+    },
+    {
+      "teamId": "fb-575",
+      "title": 0.1,
+      "lastWeek": 0.1,
+      "topFinish": 0.987,
+      "relegation": 0.0,
+      "record": "34"
+    },
+    {
+      "teamId": "fb-619",
+      "title": 0.003,
+      "lastWeek": 0.003,
+      "topFinish": 0.771,
+      "relegation": 0.0,
+      "record": "28"
+    },
+    {
+      "teamId": "fb-1124",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.096,
+      "relegation": 0.0,
+      "record": "27"
+    },
+    {
+      "teamId": "fb-1123",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.142,
+      "relegation": 0.0,
+      "record": "26"
+    },
+    {
+      "teamId": "fb-5050",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.009,
+      "relegation": 0.001,
+      "record": "22"
+    },
+    {
+      "teamId": "fb-5046",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.001,
+      "relegation": 0.018,
+      "record": "19"
+    },
+    {
+      "teamId": "fb-949",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.147,
+      "record": "15"
+    },
+    {
+      "teamId": "fb-17991",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.211,
+      "record": "13"
+    },
+    {
+      "teamId": "fb-957",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.411,
+      "record": "9"
+    },
+    {
+      "teamId": "fb-955",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.627,
+      "record": "9"
+    },
+    {
+      "teamId": "fb-12260",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.611,
+      "record": "7"
+    },
+    {
+      "teamId": "fb-2110",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.974,
+      "record": "2"
+    }
+  ]
+}
