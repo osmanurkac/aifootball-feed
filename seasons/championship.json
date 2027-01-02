@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "league": "Championship",
+  "sport": "football",
+  "topFinishLabel": "Top 4",
+  "recordLabel": "Pts",
+  "entries": [
+    {
+      "teamId": "fb-70",
+      "title": 0.642,
+      "lastWeek": 0.642,
+      "topFinish": 0.927,
+      "relegation": 0.0,
+      "record": "51"
+    },
+    {
+      "teamId": "fb-60",
+      "title": 0.085,
+      "lastWeek": 0.085,
+      "topFinish": 0.521,
+      "relegation": 0.0,
+      "record": "46"
+    },
+    {
+      "teamId": "fb-39",
+      "title": 0.058,
+      "lastWeek": 0.058,
+      "topFinish": 0.416,
+      "relegation": 0.0,
+      "record": "44"
+    },
+    {
+      "teamId": "fb-75",
+      "title": 0.05,
+      "lastWeek": 0.05,
+      "topFinish": 0.404,
+      "relegation": 0.0,
+      "record": "45"
+    },
+    {
+      "teamId": "fb-48",
+      "title": 0.047,
+      "lastWeek": 0.047,
+      "topFinish": 0.366,
+      "relegation": 0.0,
+      "record": "41"
+    },
+    {
+      "teamId": "fb-54",
+      "title": 0.033,
+      "lastWeek": 0.033,
+      "topFinish": 0.32,
+      "relegation": 0.0,
+      "record": "42"
+    },
+    {
+      "teamId": "fb-41",
+      "title": 0.031,
+      "lastWeek": 0.031,
+      "topFinish": 0.276,
+      "relegation": 0.0,
+      "record": "38"
+    },
+    {
+      "teamId": "fb-71",
+      "title": 0.023,
+      "lastWeek": 0.023,
+      "topFinish": 0.242,
+      "relegation": 0.0,
+      "record": "39"
+    },
+    {
+      "teamId": "fb-76",
+      "title": 0.014,
+      "lastWeek": 0.014,
+      "topFinish": 0.191,
+      "relegation": 0.0,
+      "record": "40"
+    },
+    {
+      "teamId": "fb-62",
+      "title": 0.01,
+      "lastWeek": 0.01,
+      "topFinish": 0.138,
+      "relegation": 0.001,
+      "record": "36"
+    },
+    {
+      "teamId": "fb-72",
+      "title": 0.004,
+      "lastWeek": 0.004,
+      "topFinish": 0.062,
+      "relegation": 0.003,
+      "record": "37"
+    },
+    {
+      "teamId": "fb-1837",
+      "title": 0.002,
+      "lastWeek": 0.002,
+      "topFinish": 0.042,
+      "relegation": 0.006,
+      "record": "35"
+    },
+    {
+      "teamId": "fb-68",
+      "title": 0.001,
+      "lastWeek": 0.001,
+      "topFinish": 0.038,
+      "relegation": 0.007,
+      "record": "36"
+    },
+    {
+      "teamId": "fb-58",
+      "title": 0.001,
+      "lastWeek": 0.001,
+      "topFinish": 0.032,
+      "relegation": 0.008,
+      "record": "33"
+    },
+    {
+      "teamId": "fb-67",
+      "title": 0.001,
+      "lastWeek": 0.001,
+      "topFinish": 0.013,
+      "relegation": 0.017,
+      "record": "33"
+    },
+    {
+      "teamId": "fb-43",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.006,
+      "relegation": 0.039,
+      "record": "31"
+    },
+    {
+      "teamId": "fb-1355",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.005,
+      "relegation": 0.06,
+      "record": "30"
+    },
+    {
+      "teamId": "fb-1335",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.001,
+      "relegation": 0.144,
+      "record": "28"
+    },
+    {
+      "teamId": "fb-44",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.001,
+      "relegation": 0.142,
+      "record": "23"
+    },
+    {
+      "teamId": "fb-38",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.491,
+      "record": "22"
+    },
+    {
+      "teamId": "fb-69",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.36,
+      "record": "22"
+    },
+    {
+      "teamId": "fb-1379",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.566,
+      "record": "22"
+    },
+    {
+      "teamId": "fb-56",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.584,
+      "record": "20"
+    },
+    {
+      "teamId": "fb-59",
+      "title": 0.0,
+      "lastWeek": 0.0,
+      "topFinish": 0.0,
+      "relegation": 0.572,
+      "record": "19"
+    }
+  ]
+}
